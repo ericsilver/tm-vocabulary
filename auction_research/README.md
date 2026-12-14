@@ -63,3 +63,35 @@ Differentiating in b, the price density f_p(b) factors out, giving
 This does not hold when rivals react to early bids (step-by-step bidders,
 attachment, herding). The agent-based model is for measuring how much those
 reactions cost.
+
+## Running locally (multi-day scrape)
+
+Needs only Python 3.8+ (standard library). From this folder:
+
+```
+# resume the main backfill: both conditions, retail > $500, newest to older
+python3 macbid_scrape.py --db data/macbid_full.sqlite --from-id 105480 --to-id 90000 \
+    --conditions "LIKE NEW,OPEN BOX" --min-retail 500 --delay 1.0
+
+# later, pick up auctions that were open during the first pass, plus new ones
+python3 macbid_scrape.py --db data/macbid_full.sqlite --from-id 106500 --to-id 105000 \
+    --conditions "LIKE NEW,OPEN BOX" --min-retail 500
+```
+
+Interrupt with Ctrl-C at any time; rerunning skips finished auctions and fetches any
+bid histories not yet stored. Auctions marked `open` are retried on each run.
+To keep a laptop awake on macOS: prefix the command with `caffeinate -i`.
+
+State at hand-off (2026-12-14): `data/macbid_full.sqlite` has auctions
+105332–105480 scanned (many still open at the time). `data/test_likenew.sqlite` is the
+earlier test pass (105000–105130, LIKE NEW only) and can be discarded once the full
+run covers that range.
+
+## Findings so far
+
+- Open lots: the bid-history endpoint returns the current leader's proxy maximum
+  (`bid_amount` on the row with `isCurrentWinner`), which the site hides. Example:
+  leader max $60 while the site displays $41.
+- Money left on the table (winner's stated max − price), test pass, 70 lots:
+  $1,461 on $22,376 of revenue = 6.5%. 71% of winners show no gap, because their
+  winning bid was a manual bid at the price, so this is a lower bound.
