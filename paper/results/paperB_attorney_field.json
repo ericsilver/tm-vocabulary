@@ -1,0 +1,316 @@
+{
+ "all": [
+  {
+   "passed": false,
+   "n": 1623906,
+   "lists_attorney": 0.7059743404388428,
+   "changed_after_registration": 0.16882996922235646
+  },
+  {
+   "passed": true,
+   "n": 1480628,
+   "lists_attorney": 0.8563136458396912,
+   "changed_after_registration": 0.45021234233041657
+  }
+ ],
+ "by_period": [
+  {
+   "late": false,
+   "passed": false,
+   "n": 703351,
+   "lists_attorney": 0.756798505783081,
+   "changed_after_registration": 0.13484874550544465
+  },
+  {
+   "late": false,
+   "passed": true,
+   "n": 663664,
+   "lists_attorney": 0.8589361310005188,
+   "changed_after_registration": 0.4579259986981364
+  },
+  {
+   "late": true,
+   "passed": false,
+   "n": 920555,
+   "lists_attorney": 0.6671420931816101,
+   "changed_after_registration": 0.19479335835447095
+  },
+  {
+   "late": true,
+   "passed": true,
+   "n": 816964,
+   "lists_attorney": 0.8541833162307739,
+   "changed_after_registration": 0.4439461224729609
+  }
+ ],
+ "china_by_period": [
+  {
+   "late": false,
+   "passed": false,
+   "n": 3559,
+   "lists_attorney": 0.3711716830730438,
+   "changed_after_registration": 0.12784490025288003
+  },
+  {
+   "late": false,
+   "passed": true,
+   "n": 4104,
+   "lists_attorney": 0.5462962985038757,
+   "changed_after_registration": 0.41471734892787526
+  },
+  {
+   "late": true,
+   "passed": false,
+   "n": 57905,
+   "lists_attorney": 0.18587341904640198,
+   "changed_after_registration": 0.08503583455660133
+  },
+  {
+   "late": true,
+   "passed": true,
+   "n": 39263,
+   "lists_attorney": 0.8816443085670471,
+   "changed_after_registration": 0.34174668262741004
+  }
+ ],
+ "by_year": [
+  {
+   "reg_year": 2002,
+   "passed": false,
+   "n": 77695,
+   "lists_attorney": 0.8506210446357727,
+   "changed_after_registration": 0.09351953150138362
+  },
+  {
+   "reg_year": 2002,
+   "passed": true,
+   "n": 67678,
+   "lists_attorney": 0.8924170136451721,
+   "changed_after_registration": 0.4416944945181595
+  },
+  {
+   "reg_year": 2003,
+   "passed": false,
+   "n": 68532,
+   "lists_attorney": 0.8302252888679504,
+   "changed_after_registration": 0.11638358722932353
+  },
+  {
+   "reg_year": 2003,
+   "passed": true,
+   "n": 61398,
+   "lists_attorney": 0.8982214331626892,
+   "changed_after_registration": 0.45993354832404965
+  },
+  {
+   "reg_year": 2004,
+   "passed": false,
+   "n": 56927,
+   "lists_attorney": 0.8135858178138733,
+   "changed_after_registration": 0.13612169972069493
+  },
+  {
+   "reg_year": 2004,
+   "passed": true,
+   "n": 55775,
+   "lists_attorney": 0.8887853026390076,
+   "changed_after_registration": 0.47089197669206634
+  },
+  {
+   "reg_year": 2005,
+   "passed": false,
+   "n": 58467,
+   "lists_attorney": 0.7926864624023438,
+   "changed_after_registration": 0.15189765166675218
+  },
+  {
+   "reg_year": 2005,
+   "passed": true,
+   "n": 62485,
+   "lists_attorney": 0.8642874360084534,
+   "changed_after_registration": 0.47164919580699366
+  },
+  {
+   "reg_year": 2006,
+   "passed": false,
+   "n": 77131,
+   "lists_attorney": 0.7638822197914124,
+   "changed_after_registration": 0.14794310977428013
+  },
+  {
+   "reg_year": 2006,
+   "passed": true,
+   "n": 75550,
+   "lists_attorney": 0.848140299320221,
+   "changed_after_registration": 0.4673064195896757
+  },
+  {
+   "reg_year": 2007,
+   "passed": false,
+   "n": 87189,
+   "lists_attorney": 0.7220750451087952,
+   "changed_after_registration": 0.1436763811948755
+  },
+  {
+   "reg_year": 2007,
+   "passed": true,
+   "n": 82923,
+   "lists_attorney": 0.8423597812652588,
+   "changed_after_registration": 0.46100599351205335
+  },
+  {
+   "reg_year": 2008,
+   "passed": false,
+   "n": 100710,
+   "lists_attorney": 0.7236421704292297,
+   "changed_after_registration": 0.14170390229371463
+  },
+  {
+   "reg_year": 2008,
+   "passed": true,
+   "n": 93166,
+   "lists_attorney": 0.8423458933830261,
+   "changed_after_registration": 0.4452697335938003
+  },
+  {
+   "reg_year": 2009,
+   "passed": false,
+   "n": 91974,
+   "lists_attorney": 0.6970556974411011,
+   "changed_after_registration": 0.13806075630069367
+  },
+  {
+   "reg_year": 2009,
+   "passed": true,
+   "n": 84800,
+   "lists_attorney": 0.8440919518470764,
+   "changed_after_registration": 0.4527358490566038
+  },
+  {
+   "reg_year": 2010,
+   "passed": false,
+   "n": 84726,
+   "lists_attorney": 0.6819984316825867,
+   "changed_after_registration": 0.142423813233246
+  },
+  {
+   "reg_year": 2010,
+   "passed": true,
+   "n": 79889,
+   "lists_attorney": 0.8378750681877136,
+   "changed_after_registration": 0.4585487363717158
+  },
+  {
+   "reg_year": 2011,
+   "passed": false,
+   "n": 92840,
+   "lists_attorney": 0.6858250498771667,
+   "changed_after_registration": 0.1485351141749246
+  },
+  {
+   "reg_year": 2011,
+   "passed": true,
+   "n": 86758,
+   "lists_attorney": 0.8302289247512817,
+   "changed_after_registration": 0.44792411074483046
+  },
+  {
+   "reg_year": 2012,
+   "passed": false,
+   "n": 97452,
+   "lists_attorney": 0.6965275406837463,
+   "changed_after_registration": 0.15975044124286827
+  },
+  {
+   "reg_year": 2012,
+   "passed": true,
+   "n": 89659,
+   "lists_attorney": 0.8316621780395508,
+   "changed_after_registration": 0.4459786524498377
+  },
+  {
+   "reg_year": 2013,
+   "passed": false,
+   "n": 101534,
+   "lists_attorney": 0.7030649781227112,
+   "changed_after_registration": 0.16612169322591447
+  },
+  {
+   "reg_year": 2013,
+   "passed": true,
+   "n": 92339,
+   "lists_attorney": 0.8374901413917542,
+   "changed_after_registration": 0.46272972416855285
+  },
+  {
+   "reg_year": 2014,
+   "passed": false,
+   "n": 109108,
+   "lists_attorney": 0.7068867683410645,
+   "changed_after_registration": 0.18245224914763353
+  },
+  {
+   "reg_year": 2014,
+   "passed": true,
+   "n": 95104,
+   "lists_attorney": 0.8530030250549316,
+   "changed_after_registration": 0.478076631897712
+  },
+  {
+   "reg_year": 2015,
+   "passed": false,
+   "n": 113359,
+   "lists_attorney": 0.7029172778129578,
+   "changed_after_registration": 0.20433313631912772
+  },
+  {
+   "reg_year": 2015,
+   "passed": true,
+   "n": 99992,
+   "lists_attorney": 0.8582586646080017,
+   "changed_after_registration": 0.4661472917833427
+  },
+  {
+   "reg_year": 2016,
+   "passed": false,
+   "n": 123786,
+   "lists_attorney": 0.6755287647247314,
+   "changed_after_registration": 0.22033186305398025
+  },
+  {
+   "reg_year": 2016,
+   "passed": true,
+   "n": 108320,
+   "lists_attorney": 0.8618168234825134,
+   "changed_after_registration": 0.45472673559822746
+  },
+  {
+   "reg_year": 2017,
+   "passed": false,
+   "n": 136039,
+   "lists_attorney": 0.6226596832275391,
+   "changed_after_registration": 0.22084108233668287
+  },
+  {
+   "reg_year": 2017,
+   "passed": true,
+   "n": 118546,
+   "lists_attorney": 0.8696033358573914,
+   "changed_after_registration": 0.420309415754222
+  },
+  {
+   "reg_year": 2018,
+   "passed": false,
+   "n": 146437,
+   "lists_attorney": 0.5877612829208374,
+   "changed_after_registration": 0.2233451928132917
+  },
+  {
+   "reg_year": 2018,
+   "passed": true,
+   "n": 126246,
+   "lists_attorney": 0.8754811882972717,
+   "changed_after_registration": 0.3956798631243762
+  }
+ ]
+}

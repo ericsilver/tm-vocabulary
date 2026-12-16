@@ -1,0 +1,555 @@
+{
+ "nexus": {
+  "centres": [
+   {
+    "lat": 40.75,
+    "lon": -74.0,
+    "n": 148654,
+    "label": "New York, NY",
+    "share_within_50mi": 0.11969374312935903
+   },
+   {
+    "lat": 34.0,
+    "lon": -118.5,
+    "n": 55485,
+    "label": "Los Angeles, CA",
+    "share_within_50mi": 0.09585111066173686
+   },
+   {
+    "lat": 39.0,
+    "lon": -77.0,
+    "n": 33115,
+    "label": "Washington, DC",
+    "share_within_50mi": 0.03977586211200903
+   },
+   {
+    "lat": 42.0,
+    "lon": -87.75,
+    "n": 31574,
+    "label": "Chicago, IL",
+    "share_within_50mi": 0.04189041759350105
+   },
+   {
+    "lat": 37.75,
+    "lon": -122.5,
+    "n": 30915,
+    "label": "San Francisco, CA",
+    "share_within_50mi": 0.047467651295570915
+   },
+   {
+    "lat": 25.75,
+    "lon": -80.25,
+    "n": 23011,
+    "label": "Miami, FL",
+    "share_within_50mi": 0.027144284916586985
+   },
+   {
+    "lat": 33.5,
+    "lon": -112.0,
+    "n": 20105,
+    "label": "Phoenix, AZ",
+    "share_within_50mi": 0.01553753065522926
+   },
+   {
+    "lat": 45.0,
+    "lon": -93.25,
+    "n": 18211,
+    "label": "Minneapolis, MN",
+    "share_within_50mi": 0.019381344810684455
+   },
+   {
+    "lat": 29.75,
+    "lon": -95.5,
+    "n": 17490,
+    "label": "Houston, TX",
+    "share_within_50mi": 0.01612962283353763
+   },
+   {
+    "lat": 33.0,
+    "lon": -96.75,
+    "n": 17383,
+    "label": "Dallas, TX",
+    "share_within_50mi": 0.02483042363508814
+   }
+  ],
+  "n": 2403342,
+  "bands_nexus": [
+   {
+    "band": "0-10",
+    "share": 0.18127549054608125,
+    "survival_raw": 46.86951272416777
+   },
+   {
+    "band": "10-25",
+    "share": 0.15000112343561592,
+    "survival_raw": 47.14122450791115
+   },
+   {
+    "band": "25-50",
+    "share": 0.11642537766160621,
+    "survival_raw": 46.576962939137275
+   },
+   {
+    "band": "50-100",
+    "share": 0.09964000129819227,
+    "survival_raw": 49.43729668558352
+   },
+   {
+    "band": "100-200",
+    "share": 0.1403300071317357,
+    "survival_raw": 49.9530037567344
+   },
+   {
+    "band": "200-1000000000.0",
+    "share": 0.31232799992676863,
+    "survival_raw": 49.541252626123885
+   }
+  ],
+  "bands_classhub": [
+   {
+    "band": "0-10",
+    "share": 0.06896563202407315,
+    "survival_raw": 45.34051692931438
+   },
+   {
+    "band": "10-25",
+    "share": 0.027457182539979745,
+    "survival_raw": 46.115261634514845
+   },
+   {
+    "band": "25-50",
+    "share": 0.027284506324942517,
+    "survival_raw": 46.98203556287553
+   },
+   {
+    "band": "50-100",
+    "share": 0.030886573779345596,
+    "survival_raw": 49.502229526747584
+   },
+   {
+    "band": "100-200",
+    "share": 0.05931448790892016,
+    "survival_raw": 49.37040960204275
+   },
+   {
+    "band": "200-1000000000.0",
+    "share": 0.7860916174227388,
+    "survival_raw": 48.679923800328915
+   }
+  ],
+  "m_nexus": {
+   "atyp": [
+    5.367,
+    0.241
+   ],
+   "lead": [
+    -2.322,
+    0.24
+   ],
+   "atyp_x_lead": [
+    -0.029,
+    0.609
+   ],
+   "nx_0_10": [
+    -2.821,
+    0.662
+   ],
+   "nx_10_25": [
+    -2.084,
+    0.264
+   ],
+   "nx_25_50": [
+    -3.032,
+    0.317
+   ],
+   "nx_50_100": [
+    -0.655,
+    0.275
+   ],
+   "nx_100_200": [
+    0.24,
+    0.259
+   ],
+   "_n": 2403342
+  },
+  "m_nexus_density": {
+   "atyp": [
+    5.249,
+    0.244
+   ],
+   "lead": [
+    -2.328,
+    0.24
+   ],
+   "atyp_x_lead": [
+    0.107,
+    0.608
+   ],
+   "nx_0_10": [
+    -0.663,
+    0.764
+   ],
+   "nx_10_25": [
+    -0.952,
+    0.291
+   ],
+   "nx_25_50": [
+    -2.256,
+    0.334
+   ],
+   "nx_50_100": [
+    -0.426,
+    0.274
+   ],
+   "nx_100_200": [
+    0.271,
+    0.258
+   ],
+   "log_density": [
+    -0.65,
+    0.052
+   ],
+   "_n": 2403342
+  },
+  "m_classhub": {
+   "atyp": [
+    5.369,
+    0.225
+   ],
+   "lead": [
+    -2.348,
+    0.236
+   ],
+   "atyp_x_lead": [
+    0.032,
+    0.603
+   ],
+   "ch_0_10": [
+    -3.884,
+    1.485
+   ],
+   "ch_10_25": [
+    -2.368,
+    0.507
+   ],
+   "ch_25_50": [
+    -2.029,
+    0.794
+   ],
+   "ch_50_100": [
+    1.202,
+    0.434
+   ],
+   "ch_100_200": [
+    0.73,
+    0.306
+   ],
+   "_n": 2403342
+  },
+  "m_classhub_density": {
+   "atyp": [
+    5.226,
+    0.23
+   ],
+   "lead": [
+    -2.329,
+    0.236
+   ],
+   "atyp_x_lead": [
+    0.141,
+    0.603
+   ],
+   "ch_0_10": [
+    -1.745,
+    1.629
+   ],
+   "ch_10_25": [
+    -1.706,
+    0.506
+   ],
+   "ch_25_50": [
+    -1.858,
+    0.795
+   ],
+   "ch_50_100": [
+    1.075,
+    0.434
+   ],
+   "ch_100_200": [
+    0.607,
+    0.305
+   ],
+   "log_density": [
+    -0.647,
+    0.051
+   ],
+   "_n": 2403342
+  },
+  "m_both_counsel": {
+   "atyp": [
+    4.874,
+    0.222
+   ],
+   "lead": [
+    -2.029,
+    0.233
+   ],
+   "atyp_x_lead": [
+    -0.128,
+    0.598
+   ],
+   "nx_0_10": [
+    0.076,
+    0.433
+   ],
+   "nx_10_25": [
+    -0.441,
+    0.31
+   ],
+   "nx_25_50": [
+    -1.714,
+    0.318
+   ],
+   "nx_50_100": [
+    -0.462,
+    0.281
+   ],
+   "nx_100_200": [
+    0.2,
+    0.268
+   ],
+   "ch_0_10": [
+    -2.22,
+    1.462
+   ],
+   "ch_10_25": [
+    -1.373,
+    0.508
+   ],
+   "ch_25_50": [
+    -0.292,
+    0.781
+   ],
+   "ch_50_100": [
+    1.126,
+    0.461
+   ],
+   "ch_100_200": [
+    0.374,
+    0.315
+   ],
+   "log_density": [
+    -0.657,
+    0.078
+   ],
+   "counsel": [
+    12.569,
+    0.222
+   ],
+   "_n": 2403342
+  },
+  "m_interactions": {
+   "atyp": [
+    5.15,
+    0.225
+   ],
+   "lead": [
+    -2.772,
+    0.222
+   ],
+   "atyp_x_lead": [
+    0.239,
+    0.6
+   ],
+   "near_classhub": [
+    -1.84,
+    0.752
+   ],
+   "near_ch_x_atyp": [
+    -0.298,
+    1.164
+   ],
+   "near_ch_x_lead": [
+    2.533,
+    1.297
+   ],
+   "near_nexus": [
+    0.041,
+    0.309
+   ],
+   "near_nx_x_atyp": [
+    0.327,
+    0.444
+   ],
+   "near_nx_x_lead": [
+    0.351,
+    0.384
+   ],
+   "log_density": [
+    -0.655,
+    0.047
+   ],
+   "_n": 2403342
+  }
+ },
+ "movers": {
+  "owners_multi_year": 155820,
+  "owners_any_move": 31344,
+  "share_any_move": 0.20115517905275318,
+  "share_any_move_by_years": {
+   "2": 0.1339,
+   "3": 0.203,
+   "4": 0.2583,
+   "5": 0.3121,
+   "6": 0.4537
+  },
+  "clean_movers": 21060,
+  "median_move_miles": 789.4378349050545,
+  "toward_national_centre": 0.40289648622981955,
+  "away_from_national_centre": 0.4318613485280152,
+  "toward_class_hub": 0.4832383665716999,
+  "away_from_class_hub": 0.4721272554605888,
+  "start_within_25mi_of_centre": 0.27464387464387463,
+  "end_within_25mi_of_centre": 0.2657644824311491,
+  "top_flows": [
+   {
+    "from": "elsewhere",
+    "to": "elsewhere",
+    "len": 11373
+   },
+   {
+    "from": "New York, NY",
+    "to": "elsewhere",
+    "len": 1055
+   },
+   {
+    "from": "elsewhere",
+    "to": "New York, NY",
+    "len": 910
+   },
+   {
+    "from": "Los Angeles, CA",
+    "to": "elsewhere",
+    "len": 772
+   },
+   {
+    "from": "elsewhere",
+    "to": "Los Angeles, CA",
+    "len": 650
+   },
+   {
+    "from": "Chicago, IL",
+    "to": "elsewhere",
+    "len": 426
+   },
+   {
+    "from": "Washington, DC",
+    "to": "elsewhere",
+    "len": 401
+   },
+   {
+    "from": "elsewhere",
+    "to": "Washington, DC",
+    "len": 382
+   },
+   {
+    "from": "elsewhere",
+    "to": "Chicago, IL",
+    "len": 375
+   },
+   {
+    "from": "San Francisco, CA",
+    "to": "elsewhere",
+    "len": 348
+   },
+   {
+    "from": "elsewhere",
+    "to": "Dallas, TX",
+    "len": 342
+   },
+   {
+    "from": "elsewhere",
+    "to": "San Francisco, CA",
+    "len": 300
+   },
+   {
+    "from": "elsewhere",
+    "to": "Phoenix, AZ",
+    "len": 272
+   },
+   {
+    "from": "Dallas, TX",
+    "to": "elsewhere",
+    "len": 264
+   },
+   {
+    "from": "elsewhere",
+    "to": "Houston, TX",
+    "len": 236
+   }
+  ],
+  "net_inflow_by_centre": {
+   "New York, NY": -131,
+   "Los Angeles, CA": -105,
+   "Washington, DC": -14,
+   "Chicago, IL": -74,
+   "San Francisco, CA": -112,
+   "Miami, FL": 1,
+   "Phoenix, AZ": 45,
+   "Minneapolis, MN": -5,
+   "Houston, TX": 95,
+   "Dallas, TX": 113,
+   "elsewhere": 187
+  },
+  "prepost_movers_all": {
+   "owners": 21060,
+   "post_minus_pre": -6.348244301965799,
+   "se": 0.380741129358578
+  },
+  "prepost_movers_toward_centre": {
+   "owners": 8485,
+   "post_minus_pre": -6.141959675596318,
+   "se": 0.6026704201695668
+  },
+  "prepost_movers_not_toward_centre": {
+   "owners": 12575,
+   "post_minus_pre": -6.4874351611900565,
+   "se": 0.4911644130627282
+  },
+  "prepost_movers_toward_class_hub": {
+   "owners": 10177,
+   "post_minus_pre": -6.753788775902204,
+   "se": 0.552760970508572
+  },
+  "prepost_never_movers": {
+   "owners": 109809,
+   "post_minus_pre": -6.3651087853067505,
+   "se": 0.1471430947231881
+  },
+  "prepost_periphery_to_centre": {
+   "owners": 3903,
+   "post_minus_pre": -5.644420763610861,
+   "se": 0.8901971849908158
+  },
+  "prepost_centre_to_periphery": {
+   "owners": 4090,
+   "post_minus_pre": -6.940486260107121,
+   "se": 0.8704744406625317
+  },
+  "prepost_tech_into_bay_area": {
+   "owners": 317,
+   "post_minus_pre": -9.984874724898923,
+   "se": 2.9564984176518974
+  },
+  "prepost_tech_other_moves": {
+   "owners": 6111,
+   "post_minus_pre": -6.219241285534922,
+   "se": 0.7217507744259017
+  },
+  "prepost_tech_never_movers": {
+   "owners": 32562,
+   "post_minus_pre": -6.87264623280128,
+   "se": 0.2728539280709918
+  }
+ }
+}

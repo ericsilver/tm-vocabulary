@@ -1,0 +1,63 @@
+{
+ "owner_changes": {
+  "registrations": 3104534,
+  "applicants": 1289518,
+  "current_owners": 1268177,
+  "applicant_name_differs": 0.22026117411425086,
+  "first_old": 0.326998834607706,
+  "first_new": 0.3317383542908533,
+  "first_old_only": 0.024812419512880195,
+  "first_new_only": 0.02955193919602749,
+  "est_old": 0.1976135548845656,
+  "est_new": 0.18622633863890684,
+  "est_old_only": 0.035256821152546566,
+  "patents_old": 0.19605486684958193,
+  "patents_new": 0.19121903641577126,
+  "patents_by_filing_year": 0.146339837154304
+ },
+ "registrations_whose_applicant_name_is_never_a_current_owner": 0.05783154573278948,
+ "panel_match": {
+  "applicants": 2656024,
+  "with_private_offering": 37635,
+  "ciks_reporting_financials_but_never_looked_up_for_a_listing": 87
+ },
+ "text_check": {
+  "multi_class_scored_on_statement": 572967,
+  "multi_class_whole_text": 135,
+  "atyp_p999_vs_november": 0.0004118382930755615,
+  "lead_p999": 0.0004078298807144165,
+  "len_p999": 0.0,
+  "multi_class_primary_theme_changes": 205165,
+  "share_with_per_class_scores": 1.0
+ },
+ "factor_shares": {
+  "site": [
+   0.0889,
+   0.0688
+  ],
+  "contract": [
+   0.0533,
+   0.0419
+  ],
+  "platform": [
+   0.0187,
+   0.0142
+  ],
+  "gpt": [
+   0.1475,
+   0.1166
+  ],
+  "invention": [
+   0.0041,
+   0.0034
+  ],
+  "consumer": [
+   0.0042,
+   0.0034
+  ],
+  "imported": [
+   0.053,
+   0.04
+  ]
+ }
+}

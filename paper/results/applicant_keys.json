@@ -1,0 +1,20 @@
+{
+ "links": {
+  "records": 288852,
+  "pairs": 153558,
+  "pairs_clean_text": 151448,
+  "pairs_kept": 105839,
+  "pairs_rejected_timing": 34661,
+  "names": 201942,
+  "components": 96141,
+  "largest": 8
+ },
+ "filings": {
+  "applications": 12805024,
+  "applicant_name_differs_from_current_owner": 0.12008005607798938,
+  "relabelled_by_rename_link": 0.05203270216440047,
+  "first_time": 0.36897658294119556,
+  "applicants": 4724754,
+  "current_owners": 4767080
+ }
+}

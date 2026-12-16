@@ -1,0 +1,349 @@
+{
+ "raters": [
+  "ratings_raterA_sonnet",
+  "ratings_raterB_opus",
+  "ratings_raterC_haiku"
+ ],
+ "notes": {
+  "record_items": {
+   "entry": "entry_owner_growth",
+   "rivalry": "rivalry_owners",
+   "substitutes": "substitutes",
+   "buyer": "buyer_power",
+   "supplier": "platform_power"
+  },
+  "rater_items": {
+   "entry": "entry_threat",
+   "rivalry": "rivalry",
+   "substitutes": "substitutes",
+   "buyer": "buyer_power",
+   "supplier": "supplier_power"
+  },
+  "outcomes": "survival = surv_adj (w 1/se^2); lead = lead_b (w 1/se^2); margin = gm_unw x 100 (w eff_firms)"
+ },
+ "rated_force_correlations": {
+  "entry~rivalry": 0.7225297573435469,
+  "entry~substitutes": 0.7560159899580569,
+  "entry~buyer": 0.1958635546502738,
+  "entry~supplier": -0.25584028457897595,
+  "rivalry~substitutes": 0.786041014957203,
+  "rivalry~buyer": 0.5624978559362126,
+  "rivalry~supplier": 0.10168113983013344,
+  "substitutes~buyer": 0.3720810644994126,
+  "substitutes~supplier": -0.009494165649917943,
+  "buyer~supplier": -0.09140206541368909
+ },
+ "rated_first_pc_share": 0.5528151747703222,
+ "rated:survival": {
+  "n": 60,
+  "r2": 0.5920016145563,
+  "loo_r2": 0.45843894818928677,
+  "forces": {
+   "entry": {
+    "beta_per_sd": 0.28409452955331,
+    "se": 0.6040308029629119,
+    "dominance_r2": 0.04913081038218649,
+    "dominance_share": 0.08299100741306184,
+    "dominance_p05": 0.02546593819399206,
+    "dominance_p95": 0.10739304549550605,
+    "ranked_first_share": 0.0
+   },
+   "rivalry": {
+    "beta_per_sd": -2.7374120061678693,
+    "se": 0.7377574980522176,
+    "dominance_r2": 0.2807415959502127,
+    "dominance_share": 0.4742243754869249,
+    "dominance_p05": 0.17404818033151262,
+    "dominance_p95": 0.3782312272028523,
+    "ranked_first_share": 0.834
+   },
+   "substitutes": {
+    "beta_per_sd": 0.23504838979181514,
+    "se": 0.4987944264569626,
+    "dominance_r2": 0.05990079937268087,
+    "dominance_share": 0.10118350676725092,
+    "dominance_p05": 0.03258553222020972,
+    "dominance_p95": 0.11171476884004473,
+    "ranked_first_share": 0.0
+   },
+   "buyer": {
+    "beta_per_sd": 0.5663859729327199,
+    "se": 0.4306560802589952,
+    "dominance_r2": 0.04899685138861059,
+    "dominance_share": 0.08276472594645419,
+    "dominance_p05": 0.02535258155639709,
+    "dominance_p95": 0.12144899936228075,
+    "ranked_first_share": 0.0
+   },
+   "supplier": {
+    "beta_per_sd": -0.9232389522443388,
+    "se": 0.43671551053304947,
+    "dominance_r2": 0.15323155746260955,
+    "dominance_share": 0.2588363843863081,
+    "dominance_p05": 0.028971191671160006,
+    "dominance_p95": 0.29851978709200644,
+    "ranked_first_share": 0.166
+   }
+  }
+ },
+ "rated:lead_effect": {
+  "n": 60,
+  "r2": 0.4048141877498992,
+  "loo_r2": 0.22202431714932147,
+  "forces": {
+   "entry": {
+    "beta_per_sd": -1.2365226851766822,
+    "se": 0.6512461748258694,
+    "dominance_r2": 0.05444975732915973,
+    "dominance_share": 0.1345055558250337,
+    "dominance_p05": 0.014467982178002346,
+    "dominance_p95": 0.1364606040932892,
+    "ranked_first_share": 0.022
+   },
+   "rivalry": {
+    "beta_per_sd": 0.0429348883247091,
+    "se": 0.6446459266792807,
+    "dominance_r2": 0.0247077566844006,
+    "dominance_share": 0.06103480913486526,
+    "dominance_p05": 0.01717901733629283,
+    "dominance_p95": 0.06261702378289839,
+    "ranked_first_share": 0.003
+   },
+   "substitutes": {
+    "beta_per_sd": 0.07801346791478775,
+    "se": 0.4648238243888034,
+    "dominance_r2": 0.009824859098759778,
+    "dominance_share": 0.024270046347362063,
+    "dominance_p05": 0.006865619100610864,
+    "dominance_p95": 0.04949668258022075,
+    "ranked_first_share": 0.001
+   },
+   "buyer": {
+    "beta_per_sd": 0.9608580958000768,
+    "se": 0.3470644538957265,
+    "dominance_r2": 0.1351906875562528,
+    "dominance_share": 0.3339573850108629,
+    "dominance_p05": 0.06537376862727465,
+    "dominance_p95": 0.2362944573721298,
+    "ranked_first_share": 0.419
+   },
+   "supplier": {
+    "beta_per_sd": -1.4003743026358197,
+    "se": 0.4735861310477793,
+    "dominance_r2": 0.18064112708132618,
+    "dominance_share": 0.44623220368187605,
+    "dominance_p05": 0.01654016847708652,
+    "dominance_p95": 0.3569828207514381,
+    "ranked_first_share": 0.555
+   }
+  }
+ },
+ "rated:gross_margin": {
+  "n": 60,
+  "r2": 0.359091965948799,
+  "loo_r2": -0.07047626097068327,
+  "forces": {
+   "entry": {
+    "beta_per_sd": -9.640726395013052,
+    "se": 3.6469804400304127,
+    "dominance_r2": 0.10068978204187869,
+    "dominance_share": 0.280401099411496,
+    "dominance_p05": 0.025539208953360537,
+    "dominance_p95": 0.2918302677118103,
+    "ranked_first_share": 0.403
+   },
+   "rivalry": {
+    "beta_per_sd": 9.038366597890773,
+    "se": 2.339344189037915,
+    "dominance_r2": 0.07062955162410171,
+    "dominance_share": 0.19668931171290094,
+    "dominance_p05": 0.03245807216980451,
+    "dominance_p95": 0.15390720746480416,
+    "ranked_first_share": 0.044
+   },
+   "substitutes": {
+    "beta_per_sd": 3.210598986874823,
+    "se": 2.668101135296244,
+    "dominance_r2": 0.017320304883153226,
+    "dominance_share": 0.04823361847539313,
+    "dominance_p05": 0.01162694859704956,
+    "dominance_p95": 0.11280590780872664,
+    "ranked_first_share": 0.029
+   },
+   "buyer": {
+    "beta_per_sd": -7.943962731190223,
+    "se": 1.348221274492907,
+    "dominance_r2": 0.14128542505693642,
+    "dominance_share": 0.39345192444957566,
+    "dominance_p05": 0.04332306021769793,
+    "dominance_p95": 0.29238764711974863,
+    "ranked_first_share": 0.499
+   },
+   "supplier": {
+    "beta_per_sd": -3.511933415442558,
+    "se": 2.293259911059658,
+    "dominance_r2": 0.02916690234272882,
+    "dominance_share": 0.08122404595063422,
+    "dominance_p05": 0.009607308998816845,
+    "dominance_p95": 0.1537417873384895,
+    "ranked_first_share": 0.025
+   }
+  }
+ },
+ "record:survival": {
+  "n": 60,
+  "r2": 0.4611774743175704,
+  "loo_r2": 0.1769130767200311,
+  "forces": {
+   "entry": {
+    "beta_per_sd": -1.0219195141055921,
+    "se": 0.3963175025224493,
+    "dominance_r2": 0.15485500946778724,
+    "dominance_share": 0.3357818152261984,
+    "dominance_p05": 0.04983055709903798,
+    "dominance_p95": 0.2961141085846004,
+    "ranked_first_share": 0.316
+   },
+   "rivalry": {
+    "beta_per_sd": -0.1598191538474738,
+    "se": 0.37908704158404494,
+    "dominance_r2": 0.004126715865311394,
+    "dominance_share": 0.008948216457054679,
+    "dominance_p05": 0.001435114528704381,
+    "dominance_p95": 0.0880327982975375,
+    "ranked_first_share": 0.008
+   },
+   "substitutes": {
+    "beta_per_sd": 0.5130311304501645,
+    "se": 0.46176817972726597,
+    "dominance_r2": 0.01405298971735946,
+    "dominance_share": 0.030471977709133437,
+    "dominance_p05": 0.008093233006257985,
+    "dominance_p95": 0.06045263562445451,
+    "ranked_first_share": 0.002
+   },
+   "buyer": {
+    "beta_per_sd": -0.7464397548263768,
+    "se": 0.37427834657818604,
+    "dominance_r2": 0.06439407732857712,
+    "dominance_share": 0.13962971071790656,
+    "dominance_p05": 0.008466816712150918,
+    "dominance_p95": 0.20578214022112978,
+    "ranked_first_share": 0.11
+   },
+   "supplier": {
+    "beta_per_sd": -1.548915307859204,
+    "se": 0.3401962854913186,
+    "dominance_r2": 0.22374868193853512,
+    "dominance_share": 0.485168279889707,
+    "dominance_p05": 0.03970281639014435,
+    "dominance_p95": 0.36749964342475466,
+    "ranked_first_share": 0.564
+   }
+  }
+ },
+ "record:lead_effect": {
+  "n": 60,
+  "r2": 0.5193277612419587,
+  "loo_r2": 0.40399102951996135,
+  "forces": {
+   "entry": {
+    "beta_per_sd": -0.6098553691300733,
+    "se": 0.28941961187620185,
+    "dominance_r2": 0.09235616654924923,
+    "dominance_share": 0.17783791555525924,
+    "dominance_p05": 0.01249847236024094,
+    "dominance_p95": 0.22773616508134562,
+    "ranked_first_share": 0.066
+   },
+   "rivalry": {
+    "beta_per_sd": -0.01009776974868376,
+    "se": 0.22118075698010603,
+    "dominance_r2": 0.0009227256651653656,
+    "dominance_share": 0.0017767693815533602,
+    "dominance_p05": 0.0012397349928428157,
+    "dominance_p95": 0.037268700253471135,
+    "ranked_first_share": 0.001
+   },
+   "substitutes": {
+    "beta_per_sd": -0.6379686304836888,
+    "se": 0.24473569959979932,
+    "dominance_r2": 0.10894071490870558,
+    "dominance_share": 0.20977256183681914,
+    "dominance_p05": 0.06175114601104378,
+    "dominance_p95": 0.20107079382234433,
+    "ranked_first_share": 0.142
+   },
+   "buyer": {
+    "beta_per_sd": -0.49422616098804817,
+    "se": 0.146198931708987,
+    "dominance_r2": 0.047015340121975814,
+    "dominance_share": 0.09053115128977485,
+    "dominance_p05": 0.014235508698622609,
+    "dominance_p95": 0.11170319928633507,
+    "ranked_first_share": 0.017
+   },
+   "supplier": {
+    "beta_per_sd": -1.299891494500738,
+    "se": 0.2960570180580516,
+    "dominance_r2": 0.2700928139968625,
+    "dominance_share": 0.5200816019365936,
+    "dominance_p05": 0.05817945492164337,
+    "dominance_p95": 0.39708102476958707,
+    "ranked_first_share": 0.774
+   }
+  }
+ },
+ "record:gross_margin": {
+  "n": 60,
+  "r2": 0.22034645770631367,
+  "loo_r2": -0.17561101578091765,
+  "forces": {
+   "entry": {
+    "beta_per_sd": -1.5166431435117225,
+    "se": 1.3090336600051051,
+    "dominance_r2": 0.012488147551684436,
+    "dominance_share": 0.056675054737340566,
+    "dominance_p05": 0.0031526304467694704,
+    "dominance_p95": 0.09173048202640252,
+    "ranked_first_share": 0.014
+   },
+   "rivalry": {
+    "beta_per_sd": -0.08956442315764246,
+    "se": 1.6365407202063307,
+    "dominance_r2": 0.004180983046229655,
+    "dominance_share": 0.018974587065076525,
+    "dominance_p05": 0.0024819538521164033,
+    "dominance_p95": 0.139314695904029,
+    "ranked_first_share": 0.059
+   },
+   "substitutes": {
+    "beta_per_sd": 1.073194274885159,
+    "se": 1.5278065338804074,
+    "dominance_r2": 0.03552977799608169,
+    "dominance_share": 0.1612450609187334,
+    "dominance_p05": 0.0035993664339113176,
+    "dominance_p95": 0.20138513679636633,
+    "ranked_first_share": 0.109
+   },
+   "buyer": {
+    "beta_per_sd": -0.6114983776769538,
+    "se": 0.8484183679126927,
+    "dominance_r2": 0.001849792160921071,
+    "dominance_share": 0.008394925791757199,
+    "dominance_p05": 0.0011402333897846237,
+    "dominance_p95": 0.05706130215034972,
+    "ranked_first_share": 0.005
+   },
+   "supplier": {
+    "beta_per_sd": 4.5123505882155595,
+    "se": 0.9555026990364911,
+    "dominance_r2": 0.166297756951397,
+    "dominance_share": 0.7547103714870923,
+    "dominance_p05": 0.06124690669562181,
+    "dominance_p95": 0.27882015247537556,
+    "ranked_first_share": 0.813
+   }
+  }
+ }
+}

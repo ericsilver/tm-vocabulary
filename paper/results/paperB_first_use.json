@@ -1,0 +1,5636 @@
+{
+ "build": {
+  "arrivals": 405,
+  "arrival_fu_minus_fy": {
+   "mean": 4.720987654320988,
+   "median": 3.0,
+   "share_earlier": 0.1259259259259259
+  },
+  "frame_vocab_marks": 380341,
+  "credible_share_vocab_marks": 0.815562876471377,
+  "arrivals_table": [
+   [
+    "001",
+    "3d printing",
+    2015,
+    2013
+   ],
+   [
+    "002",
+    "3d printing",
+    null,
+    2013
+   ],
+   [
+    "003",
+    "3d printing",
+    null,
+    2017
+   ],
+   [
+    "004",
+    "3d printing",
+    null,
+    2017
+   ],
+   [
+    "005",
+    "3d printing",
+    2024,
+    2016
+   ],
+   [
+    "006",
+    "3d printing",
+    2016,
+    2014
+   ],
+   [
+    "007",
+    "3d printing",
+    2012,
+    2011
+   ],
+   [
+    "008",
+    "3d printing",
+    null,
+    2017
+   ],
+   [
+    "009",
+    "3d printing",
+    2011,
+    2007
+   ],
+   [
+    "010",
+    "3d printing",
+    2016,
+    2014
+   ],
+   [
+    "011",
+    "3d printing",
+    2017,
+    2014
+   ],
+   [
+    "012",
+    "3d printing",
+    2018,
+    2015
+   ],
+   [
+    "013",
+    "3d printing",
+    null,
+    2021
+   ],
+   [
+    "014",
+    "3d printing",
+    null,
+    2014
+   ],
+   [
+    "015",
+    "3d printing",
+    null,
+    2018
+   ],
+   [
+    "016",
+    "3d printing",
+    2014,
+    2013
+   ],
+   [
+    "017",
+    "3d printing",
+    2011,
+    2013
+   ],
+   [
+    "018",
+    "3d printing",
+    2021,
+    2017
+   ],
+   [
+    "019",
+    "3d printing",
+    2020,
+    2015
+   ],
+   [
+    "020",
+    "3d printing",
+    2020,
+    2015
+   ],
+   [
+    "021",
+    "3d printing",
+    2017,
+    2015
+   ],
+   [
+    "022",
+    "3d printing",
+    null,
+    2017
+   ],
+   [
+    "023",
+    "3d printing",
+    null,
+    2025
+   ],
+   [
+    "024",
+    "3d printing",
+    null,
+    2017
+   ],
+   [
+    "025",
+    "3d printing",
+    2020,
+    2015
+   ],
+   [
+    "026",
+    "3d printing",
+    null,
+    2020
+   ],
+   [
+    "027",
+    "3d printing",
+    null,
+    2018
+   ],
+   [
+    "028",
+    "3d printing",
+    2018,
+    2015
+   ],
+   [
+    "029",
+    "3d printing",
+    null,
+    2018
+   ],
+   [
+    "030",
+    "3d printing",
+    null,
+    2017
+   ],
+   [
+    "031",
+    "3d printing",
+    null,
+    2018
+   ],
+   [
+    "032",
+    "3d printing",
+    null,
+    2019
+   ],
+   [
+    "033",
+    "3d printing",
+    null,
+    2025
+   ],
+   [
+    "034",
+    "3d printing",
+    null,
+    2020
+   ],
+   [
+    "035",
+    "3d printing",
+    2013,
+    2007
+   ],
+   [
+    "036",
+    "3d printing",
+    null,
+    2015
+   ],
+   [
+    "037",
+    "3d printing",
+    2015,
+    2014
+   ],
+   [
+    "038",
+    "3d printing",
+    2017,
+    2013
+   ],
+   [
+    "039",
+    "3d printing",
+    null,
+    2015
+   ],
+   [
+    "040",
+    "3d printing",
+    2009,
+    2007
+   ],
+   [
+    "041",
+    "3d printing",
+    2011,
+    2013
+   ],
+   [
+    "042",
+    "3d printing",
+    2011,
+    2007
+   ],
+   [
+    "043",
+    "3d printing",
+    null,
+    2017
+   ],
+   [
+    "044",
+    "3d printing",
+    2016,
+    2016
+   ],
+   [
+    "045",
+    "3d printing",
+    null,
+    2014
+   ],
+   [
+    "001",
+    "ai",
+    2022,
+    2019
+   ],
+   [
+    "002",
+    "ai",
+    null,
+    2020
+   ],
+   [
+    "003",
+    "ai",
+    2022,
+    2018
+   ],
+   [
+    "004",
+    "ai",
+    null,
+    2019
+   ],
+   [
+    "005",
+    "ai",
+    2022,
+    2017
+   ],
+   [
+    "006",
+    "ai",
+    null,
+    2018
+   ],
+   [
+    "007",
+    "ai",
+    2016,
+    2009
+   ],
+   [
+    "008",
+    "ai",
+    null,
+    2018
+   ],
+   [
+    "009",
+    "ai",
+    1984,
+    1986
+   ],
+   [
+    "010",
+    "ai",
+    2015,
+    2001
+   ],
+   [
+    "011",
+    "ai",
+    2019,
+    2009
+   ],
+   [
+    "012",
+    "ai",
+    2017,
+    2016
+   ],
+   [
+    "013",
+    "ai",
+    2022,
+    2020
+   ],
+   [
+    "014",
+    "ai",
+    2019,
+    2018
+   ],
+   [
+    "015",
+    "ai",
+    null,
+    2021
+   ],
+   [
+    "016",
+    "ai",
+    2016,
+    1999
+   ],
+   [
+    "017",
+    "ai",
+    null,
+    2018
+   ],
+   [
+    "018",
+    "ai",
+    2020,
+    2016
+   ],
+   [
+    "019",
+    "ai",
+    null,
+    2018
+   ],
+   [
+    "020",
+    "ai",
+    2024,
+    2017
+   ],
+   [
+    "021",
+    "ai",
+    2024,
+    2018
+   ],
+   [
+    "022",
+    "ai",
+    null,
+    2019
+   ],
+   [
+    "023",
+    "ai",
+    null,
+    2025
+   ],
+   [
+    "024",
+    "ai",
+    null,
+    2018
+   ],
+   [
+    "025",
+    "ai",
+    2019,
+    2016
+   ],
+   [
+    "026",
+    "ai",
+    null,
+    2019
+   ],
+   [
+    "027",
+    "ai",
+    null,
+    2020
+   ],
+   [
+    "028",
+    "ai",
+    2018,
+    2013
+   ],
+   [
+    "029",
+    "ai",
+    null,
+    2017
+   ],
+   [
+    "030",
+    "ai",
+    null,
+    2017
+   ],
+   [
+    "031",
+    "ai",
+    null,
+    2017
+   ],
+   [
+    "032",
+    "ai",
+    null,
+    2019
+   ],
+   [
+    "033",
+    "ai",
+    null,
+    2021
+   ],
+   [
+    "034",
+    "ai",
+    null,
+    2025
+   ],
+   [
+    "035",
+    "ai",
+    2011,
+    1998
+   ],
+   [
+    "036",
+    "ai",
+    2014,
+    2000
+   ],
+   [
+    "037",
+    "ai",
+    2017,
+    1997
+   ],
+   [
+    "038",
+    "ai",
+    2014,
+    1999
+   ],
+   [
+    "039",
+    "ai",
+    2017,
+    2015
+   ],
+   [
+    "040",
+    "ai",
+    2019,
+    2016
+   ],
+   [
+    "041",
+    "ai",
+    1998,
+    1995
+   ],
+   [
+    "042",
+    "ai",
+    1989,
+    1987
+   ],
+   [
+    "043",
+    "ai",
+    2021,
+    2018
+   ],
+   [
+    "044",
+    "ai",
+    2015,
+    2007
+   ],
+   [
+    "045",
+    "ai",
+    2014,
+    2010
+   ],
+   [
+    "001",
+    "blockchain",
+    null,
+    2020
+   ],
+   [
+    "002",
+    "blockchain",
+    null,
+    2023
+   ],
+   [
+    "003",
+    "blockchain",
+    null,
+    2020
+   ],
+   [
+    "004",
+    "blockchain",
+    null,
+    2021
+   ],
+   [
+    "005",
+    "blockchain",
+    null,
+    2018
+   ],
+   [
+    "006",
+    "blockchain",
+    2021,
+    2018
+   ],
+   [
+    "007",
+    "blockchain",
+    null,
+    2018
+   ],
+   [
+    "008",
+    "blockchain",
+    null,
+    2022
+   ],
+   [
+    "009",
+    "blockchain",
+    2010,
+    2007
+   ],
+   [
+    "010",
+    "blockchain",
+    null,
+    2018
+   ],
+   [
+    "011",
+    "blockchain",
+    2021,
+    2020
+   ],
+   [
+    "012",
+    "blockchain",
+    null,
+    2018
+   ],
+   [
+    "013",
+    "blockchain",
+    null,
+    2024
+   ],
+   [
+    "014",
+    "blockchain",
+    2020,
+    2015
+   ],
+   [
+    "015",
+    "blockchain",
+    null,
+    2022
+   ],
+   [
+    "016",
+    "blockchain",
+    2017,
+    2010
+   ],
+   [
+    "017",
+    "blockchain",
+    null,
+    2023
+   ],
+   [
+    "018",
+    "blockchain",
+    2022,
+    2019
+   ],
+   [
+    "019",
+    "blockchain",
+    null,
+    2022
+   ],
+   [
+    "020",
+    "blockchain",
+    2024,
+    2020
+   ],
+   [
+    "021",
+    "blockchain",
+    2022,
+    2019
+   ],
+   [
+    "022",
+    "blockchain",
+    null,
+    2023
+   ],
+   [
+    "023",
+    "blockchain",
+    null,
+    2025
+   ],
+   [
+    "024",
+    "blockchain",
+    null,
+    2020
+   ],
+   [
+    "025",
+    "blockchain",
+    2017,
+    2012
+   ],
+   [
+    "026",
+    "blockchain",
+    null,
+    2021
+   ],
+   [
+    "027",
+    "blockchain",
+    null,
+    2021
+   ],
+   [
+    "028",
+    "blockchain",
+    2019,
+    2013
+   ],
+   [
+    "029",
+    "blockchain",
+    null,
+    2022
+   ],
+   [
+    "030",
+    "blockchain",
+    null,
+    2021
+   ],
+   [
+    "031",
+    "blockchain",
+    null,
+    2022
+   ],
+   [
+    "032",
+    "blockchain",
+    null,
+    2020
+   ],
+   [
+    "033",
+    "blockchain",
+    null,
+    2021
+   ],
+   [
+    "034",
+    "blockchain",
+    null,
+    2022
+   ],
+   [
+    "035",
+    "blockchain",
+    2009,
+    2007
+   ],
+   [
+    "036",
+    "blockchain",
+    2004,
+    2006
+   ],
+   [
+    "037",
+    "blockchain",
+    2019,
+    2017
+   ],
+   [
+    "038",
+    "blockchain",
+    2011,
+    2007
+   ],
+   [
+    "039",
+    "blockchain",
+    2021,
+    2017
+   ],
+   [
+    "040",
+    "blockchain",
+    2022,
+    2018
+   ],
+   [
+    "041",
+    "blockchain",
+    2008,
+    2007
+   ],
+   [
+    "042",
+    "blockchain",
+    2009,
+    2007
+   ],
+   [
+    "043",
+    "blockchain",
+    2022,
+    2013
+   ],
+   [
+    "044",
+    "blockchain",
+    2015,
+    2018
+   ],
+   [
+    "045",
+    "blockchain",
+    2011,
+    2010
+   ],
+   [
+    "001",
+    "cbd / hemp",
+    2016,
+    2014
+   ],
+   [
+    "002",
+    "cbd / hemp",
+    null,
+    2019
+   ],
+   [
+    "003",
+    "cbd / hemp",
+    2015,
+    2014
+   ],
+   [
+    "004",
+    "cbd / hemp",
+    2016,
+    2018
+   ],
+   [
+    "005",
+    "cbd / hemp",
+    2013,
+    2013
+   ],
+   [
+    "006",
+    "cbd / hemp",
+    null,
+    null
+   ],
+   [
+    "007",
+    "cbd / hemp",
+    2019,
+    2019
+   ],
+   [
+    "008",
+    "cbd / hemp",
+    null,
+    null
+   ],
+   [
+    "009",
+    "cbd / hemp",
+    2018,
+    2018
+   ],
+   [
+    "010",
+    "cbd / hemp",
+    2018,
+    2018
+   ],
+   [
+    "011",
+    "cbd / hemp",
+    null,
+    2019
+   ],
+   [
+    "012",
+    "cbd / hemp",
+    null,
+    null
+   ],
+   [
+    "013",
+    "cbd / hemp",
+    null,
+    null
+   ],
+   [
+    "014",
+    "cbd / hemp",
+    null,
+    2020
+   ],
+   [
+    "015",
+    "cbd / hemp",
+    null,
+    null
+   ],
+   [
+    "016",
+    "cbd / hemp",
+    2017,
+    2018
+   ],
+   [
+    "017",
+    "cbd / hemp",
+    null,
+    null
+   ],
+   [
+    "018",
+    "cbd / hemp",
+    2021,
+    2019
+   ],
+   [
+    "019",
+    "cbd / hemp",
+    null,
+    null
+   ],
+   [
+    "020",
+    "cbd / hemp",
+    2020,
+    2019
+   ],
+   [
+    "021",
+    "cbd / hemp",
+    2019,
+    2018
+   ],
+   [
+    "022",
+    "cbd / hemp",
+    null,
+    2019
+   ],
+   [
+    "023",
+    "cbd / hemp",
+    null,
+    null
+   ],
+   [
+    "024",
+    "cbd / hemp",
+    2020,
+    2019
+   ],
+   [
+    "025",
+    "cbd / hemp",
+    2017,
+    2016
+   ],
+   [
+    "026",
+    "cbd / hemp",
+    null,
+    null
+   ],
+   [
+    "027",
+    "cbd / hemp",
+    null,
+    null
+   ],
+   [
+    "028",
+    "cbd / hemp",
+    null,
+    2019
+   ],
+   [
+    "029",
+    "cbd / hemp",
+    2018,
+    2017
+   ],
+   [
+    "030",
+    "cbd / hemp",
+    2016,
+    2014
+   ],
+   [
+    "031",
+    "cbd / hemp",
+    2016,
+    2017
+   ],
+   [
+    "032",
+    "cbd / hemp",
+    2016,
+    2016
+   ],
+   [
+    "033",
+    "cbd / hemp",
+    2019,
+    2018
+   ],
+   [
+    "034",
+    "cbd / hemp",
+    2014,
+    2015
+   ],
+   [
+    "035",
+    "cbd / hemp",
+    2014,
+    2014
+   ],
+   [
+    "036",
+    "cbd / hemp",
+    null,
+    2018
+   ],
+   [
+    "037",
+    "cbd / hemp",
+    null,
+    null
+   ],
+   [
+    "038",
+    "cbd / hemp",
+    null,
+    2021
+   ],
+   [
+    "039",
+    "cbd / hemp",
+    2018,
+    2019
+   ],
+   [
+    "040",
+    "cbd / hemp",
+    2018,
+    2017
+   ],
+   [
+    "041",
+    "cbd / hemp",
+    2016,
+    2016
+   ],
+   [
+    "042",
+    "cbd / hemp",
+    2018,
+    2017
+   ],
+   [
+    "043",
+    "cbd / hemp",
+    2019,
+    2019
+   ],
+   [
+    "044",
+    "cbd / hemp",
+    2015,
+    2015
+   ],
+   [
+    "045",
+    "cbd / hemp",
+    2019,
+    2019
+   ],
+   [
+    "001",
+    "cloud / SaaS",
+    2019,
+    2013
+   ],
+   [
+    "002",
+    "cloud / SaaS",
+    null,
+    2013
+   ],
+   [
+    "003",
+    "cloud / SaaS",
+    null,
+    2013
+   ],
+   [
+    "004",
+    "cloud / SaaS",
+    null,
+    2015
+   ],
+   [
+    "005",
+    "cloud / SaaS",
+    2015,
+    2013
+   ],
+   [
+    "006",
+    "cloud / SaaS",
+    2014,
+    2010
+   ],
+   [
+    "007",
+    "cloud / SaaS",
+    2016,
+    2013
+   ],
+   [
+    "008",
+    "cloud / SaaS",
+    null,
+    2015
+   ],
+   [
+    "009",
+    "cloud / SaaS",
+    2005,
+    2007
+   ],
+   [
+    "010",
+    "cloud / SaaS",
+    2013,
+    2011
+   ],
+   [
+    "011",
+    "cloud / SaaS",
+    2013,
+    2013
+   ],
+   [
+    "012",
+    "cloud / SaaS",
+    2015,
+    2013
+   ],
+   [
+    "013",
+    "cloud / SaaS",
+    null,
+    2016
+   ],
+   [
+    "014",
+    "cloud / SaaS",
+    2014,
+    2013
+   ],
+   [
+    "015",
+    "cloud / SaaS",
+    null,
+    2015
+   ],
+   [
+    "016",
+    "cloud / SaaS",
+    2009,
+    2009
+   ],
+   [
+    "017",
+    "cloud / SaaS",
+    null,
+    2015
+   ],
+   [
+    "018",
+    "cloud / SaaS",
+    2020,
+    2010
+   ],
+   [
+    "019",
+    "cloud / SaaS",
+    null,
+    2015
+   ],
+   [
+    "020",
+    "cloud / SaaS",
+    2014,
+    2013
+   ],
+   [
+    "021",
+    "cloud / SaaS",
+    2017,
+    2010
+   ],
+   [
+    "022",
+    "cloud / SaaS",
+    null,
+    2018
+   ],
+   [
+    "023",
+    "cloud / SaaS",
+    null,
+    2023
+   ],
+   [
+    "024",
+    "cloud / SaaS",
+    null,
+    2014
+   ],
+   [
+    "025",
+    "cloud / SaaS",
+    2012,
+    2009
+   ],
+   [
+    "026",
+    "cloud / SaaS",
+    null,
+    2015
+   ],
+   [
+    "027",
+    "cloud / SaaS",
+    null,
+    2015
+   ],
+   [
+    "028",
+    "cloud / SaaS",
+    2014,
+    2010
+   ],
+   [
+    "029",
+    "cloud / SaaS",
+    null,
+    2016
+   ],
+   [
+    "030",
+    "cloud / SaaS",
+    null,
+    2014
+   ],
+   [
+    "031",
+    "cloud / SaaS",
+    null,
+    2016
+   ],
+   [
+    "032",
+    "cloud / SaaS",
+    null,
+    2017
+   ],
+   [
+    "033",
+    "cloud / SaaS",
+    null,
+    2018
+   ],
+   [
+    "034",
+    "cloud / SaaS",
+    null,
+    2018
+   ],
+   [
+    "035",
+    "cloud / SaaS",
+    2006,
+    2007
+   ],
+   [
+    "036",
+    "cloud / SaaS",
+    2007,
+    2009
+   ],
+   [
+    "037",
+    "cloud / SaaS",
+    2008,
+    2009
+   ],
+   [
+    "038",
+    "cloud / SaaS",
+    2006,
+    2008
+   ],
+   [
+    "039",
+    "cloud / SaaS",
+    2007,
+    2008
+   ],
+   [
+    "040",
+    "cloud / SaaS",
+    2009,
+    2011
+   ],
+   [
+    "041",
+    "cloud / SaaS",
+    2007,
+    2008
+   ],
+   [
+    "042",
+    "cloud / SaaS",
+    2003,
+    1998
+   ],
+   [
+    "043",
+    "cloud / SaaS",
+    2014,
+    2011
+   ],
+   [
+    "044",
+    "cloud / SaaS",
+    2010,
+    2010
+   ],
+   [
+    "045",
+    "cloud / SaaS",
+    2008,
+    2009
+   ],
+   [
+    "001",
+    "cold brew",
+    null,
+    null
+   ],
+   [
+    "002",
+    "cold brew",
+    null,
+    null
+   ],
+   [
+    "003",
+    "cold brew",
+    null,
+    null
+   ],
+   [
+    "004",
+    "cold brew",
+    null,
+    null
+   ],
+   [
+    "005",
+    "cold brew",
+    null,
+    2019
+   ],
+   [
+    "006",
+    "cold brew",
+    null,
+    null
+   ],
+   [
+    "007",
+    "cold brew",
+    null,
+    null
+   ],
+   [
+    "008",
+    "cold brew",
+    null,
+    null
+   ],
+   [
+    "009",
+    "cold brew",
+    null,
+    null
+   ],
+   [
+    "010",
+    "cold brew",
+    null,
+    null
+   ],
+   [
+    "011",
+    "cold brew",
+    null,
+    2019
+   ],
+   [
+    "012",
+    "cold brew",
+    null,
+    null
+   ],
+   [
+    "013",
+    "cold brew",
+    null,
+    null
+   ],
+   [
+    "014",
+    "cold brew",
+    null,
+    null
+   ],
+   [
+    "015",
+    "cold brew",
+    null,
+    null
+   ],
+   [
+    "016",
+    "cold brew",
+    null,
+    null
+   ],
+   [
+    "017",
+    "cold brew",
+    null,
+    null
+   ],
+   [
+    "018",
+    "cold brew",
+    null,
+    null
+   ],
+   [
+    "019",
+    "cold brew",
+    null,
+    null
+   ],
+   [
+    "020",
+    "cold brew",
+    null,
+    null
+   ],
+   [
+    "021",
+    "cold brew",
+    2017,
+    2016
+   ],
+   [
+    "022",
+    "cold brew",
+    null,
+    null
+   ],
+   [
+    "023",
+    "cold brew",
+    null,
+    null
+   ],
+   [
+    "024",
+    "cold brew",
+    null,
+    null
+   ],
+   [
+    "025",
+    "cold brew",
+    null,
+    null
+   ],
+   [
+    "026",
+    "cold brew",
+    null,
+    null
+   ],
+   [
+    "027",
+    "cold brew",
+    null,
+    null
+   ],
+   [
+    "028",
+    "cold brew",
+    null,
+    null
+   ],
+   [
+    "029",
+    "cold brew",
+    2021,
+    2018
+   ],
+   [
+    "030",
+    "cold brew",
+    2013,
+    2014
+   ],
+   [
+    "031",
+    "cold brew",
+    null,
+    null
+   ],
+   [
+    "032",
+    "cold brew",
+    null,
+    2018
+   ],
+   [
+    "033",
+    "cold brew",
+    null,
+    2019
+   ],
+   [
+    "034",
+    "cold brew",
+    null,
+    null
+   ],
+   [
+    "035",
+    "cold brew",
+    2020,
+    2016
+   ],
+   [
+    "036",
+    "cold brew",
+    null,
+    null
+   ],
+   [
+    "037",
+    "cold brew",
+    null,
+    null
+   ],
+   [
+    "038",
+    "cold brew",
+    null,
+    null
+   ],
+   [
+    "039",
+    "cold brew",
+    null,
+    null
+   ],
+   [
+    "040",
+    "cold brew",
+    null,
+    null
+   ],
+   [
+    "041",
+    "cold brew",
+    null,
+    null
+   ],
+   [
+    "042",
+    "cold brew",
+    null,
+    2022
+   ],
+   [
+    "043",
+    "cold brew",
+    2017,
+    2016
+   ],
+   [
+    "044",
+    "cold brew",
+    null,
+    null
+   ],
+   [
+    "045",
+    "cold brew",
+    null,
+    null
+   ],
+   [
+    "001",
+    "drones",
+    null,
+    2013
+   ],
+   [
+    "002",
+    "drones",
+    null,
+    2016
+   ],
+   [
+    "003",
+    "drones",
+    null,
+    2016
+   ],
+   [
+    "004",
+    "drones",
+    null,
+    2016
+   ],
+   [
+    "005",
+    "drones",
+    null,
+    2016
+   ],
+   [
+    "006",
+    "drones",
+    2018,
+    2016
+   ],
+   [
+    "007",
+    "drones",
+    2015,
+    2005
+   ],
+   [
+    "008",
+    "drones",
+    null,
+    2016
+   ],
+   [
+    "009",
+    "drones",
+    2007,
+    2003
+   ],
+   [
+    "010",
+    "drones",
+    2016,
+    2016
+   ],
+   [
+    "011",
+    "drones",
+    2016,
+    2013
+   ],
+   [
+    "012",
+    "drones",
+    2004,
+    2000
+   ],
+   [
+    "013",
+    "drones",
+    2022,
+    2012
+   ],
+   [
+    "014",
+    "drones",
+    null,
+    2013
+   ],
+   [
+    "015",
+    "drones",
+    null,
+    2019
+   ],
+   [
+    "016",
+    "drones",
+    2016,
+    2014
+   ],
+   [
+    "017",
+    "drones",
+    null,
+    2016
+   ],
+   [
+    "018",
+    "drones",
+    2018,
+    2014
+   ],
+   [
+    "019",
+    "drones",
+    null,
+    2016
+   ],
+   [
+    "020",
+    "drones",
+    2018,
+    2015
+   ],
+   [
+    "021",
+    "drones",
+    2017,
+    2016
+   ],
+   [
+    "022",
+    "drones",
+    2021,
+    2016
+   ],
+   [
+    "023",
+    "drones",
+    null,
+    null
+   ],
+   [
+    "024",
+    "drones",
+    null,
+    2016
+   ],
+   [
+    "025",
+    "drones",
+    2016,
+    2015
+   ],
+   [
+    "026",
+    "drones",
+    null,
+    2016
+   ],
+   [
+    "027",
+    "drones",
+    null,
+    2017
+   ],
+   [
+    "028",
+    "drones",
+    2011,
+    2012
+   ],
+   [
+    "029",
+    "drones",
+    null,
+    2017
+   ],
+   [
+    "030",
+    "drones",
+    2018,
+    2016
+   ],
+   [
+    "031",
+    "drones",
+    null,
+    2016
+   ],
+   [
+    "032",
+    "drones",
+    null,
+    2016
+   ],
+   [
+    "033",
+    "drones",
+    null,
+    2016
+   ],
+   [
+    "034",
+    "drones",
+    null,
+    2023
+   ],
+   [
+    "035",
+    "drones",
+    2011,
+    2003
+   ],
+   [
+    "036",
+    "drones",
+    2015,
+    2014
+   ],
+   [
+    "037",
+    "drones",
+    2011,
+    2003
+   ],
+   [
+    "038",
+    "drones",
+    2015,
+    2014
+   ],
+   [
+    "039",
+    "drones",
+    2013,
+    2013
+   ],
+   [
+    "040",
+    "drones",
+    2015,
+    2009
+   ],
+   [
+    "041",
+    "drones",
+    2011,
+    2007
+   ],
+   [
+    "042",
+    "drones",
+    2012,
+    2003
+   ],
+   [
+    "043",
+    "drones",
+    null,
+    2016
+   ],
+   [
+    "044",
+    "drones",
+    2017,
+    2016
+   ],
+   [
+    "045",
+    "drones",
+    2013,
+    2008
+   ],
+   [
+    "001",
+    "electric vehicles",
+    2021,
+    1998
+   ],
+   [
+    "002",
+    "electric vehicles",
+    null,
+    2008
+   ],
+   [
+    "003",
+    "electric vehicles",
+    2019,
+    1997
+   ],
+   [
+    "004",
+    "electric vehicles",
+    2021,
+    2006
+   ],
+   [
+    "005",
+    "electric vehicles",
+    null,
+    1998
+   ],
+   [
+    "006",
+    "electric vehicles",
+    null,
+    2001
+   ],
+   [
+    "007",
+    "electric vehicles",
+    2000,
+    1994
+   ],
+   [
+    "008",
+    "electric vehicles",
+    2016,
+    2000
+   ],
+   [
+    "009",
+    "electric vehicles",
+    1996,
+    1978
+   ],
+   [
+    "010",
+    "electric vehicles",
+    2021,
+    2001
+   ],
+   [
+    "011",
+    "electric vehicles",
+    2015,
+    1997
+   ],
+   [
+    "012",
+    "electric vehicles",
+    1998,
+    1990
+   ],
+   [
+    "013",
+    "electric vehicles",
+    null,
+    2018
+   ],
+   [
+    "014",
+    "electric vehicles",
+    2015,
+    2000
+   ],
+   [
+    "015",
+    "electric vehicles",
+    2016,
+    2007
+   ],
+   [
+    "016",
+    "electric vehicles",
+    2015,
+    1997
+   ],
+   [
+    "017",
+    "electric vehicles",
+    null,
+    2001
+   ],
+   [
+    "018",
+    "electric vehicles",
+    2015,
+    2000
+   ],
+   [
+    "019",
+    "electric vehicles",
+    null,
+    2001
+   ],
+   [
+    "020",
+    "electric vehicles",
+    2017,
+    1998
+   ],
+   [
+    "021",
+    "electric vehicles",
+    1998,
+    1987
+   ],
+   [
+    "022",
+    "electric vehicles",
+    null,
+    2012
+   ],
+   [
+    "023",
+    "electric vehicles",
+    null,
+    2013
+   ],
+   [
+    "024",
+    "electric vehicles",
+    2017,
+    2004
+   ],
+   [
+    "025",
+    "electric vehicles",
+    2015,
+    2000
+   ],
+   [
+    "026",
+    "electric vehicles",
+    null,
+    2000
+   ],
+   [
+    "027",
+    "electric vehicles",
+    2017,
+    2012
+   ],
+   [
+    "028",
+    "electric vehicles",
+    2015,
+    1997
+   ],
+   [
+    "029",
+    "electric vehicles",
+    null,
+    2008
+   ],
+   [
+    "030",
+    "electric vehicles",
+    null,
+    2012
+   ],
+   [
+    "031",
+    "electric vehicles",
+    null,
+    2013
+   ],
+   [
+    "032",
+    "electric vehicles",
+    null,
+    2012
+   ],
+   [
+    "033",
+    "electric vehicles",
+    null,
+    2013
+   ],
+   [
+    "034",
+    "electric vehicles",
+    null,
+    2000
+   ],
+   [
+    "035",
+    "electric vehicles",
+    2007,
+    1997
+   ],
+   [
+    "036",
+    "electric vehicles",
+    2015,
+    2004
+   ],
+   [
+    "037",
+    "electric vehicles",
+    2009,
+    1993
+   ],
+   [
+    "038",
+    "electric vehicles",
+    2015,
+    2001
+   ],
+   [
+    "039",
+    "electric vehicles",
+    2009,
+    1997
+   ],
+   [
+    "040",
+    "electric vehicles",
+    2016,
+    2000
+   ],
+   [
+    "041",
+    "electric vehicles",
+    2011,
+    2001
+   ],
+   [
+    "042",
+    "electric vehicles",
+    1993,
+    1993
+   ],
+   [
+    "043",
+    "electric vehicles",
+    2023,
+    2012
+   ],
+   [
+    "044",
+    "electric vehicles",
+    null,
+    2008
+   ],
+   [
+    "045",
+    "electric vehicles",
+    2021,
+    2008
+   ],
+   [
+    "001",
+    "electronic cigarettes",
+    2009,
+    2011
+   ],
+   [
+    "002",
+    "electronic cigarettes",
+    null,
+    2019
+   ],
+   [
+    "003",
+    "electronic cigarettes",
+    2013,
+    2012
+   ],
+   [
+    "004",
+    "electronic cigarettes",
+    2018,
+    2014
+   ],
+   [
+    "005",
+    "electronic cigarettes",
+    2013,
+    2010
+   ],
+   [
+    "006",
+    "electronic cigarettes",
+    null,
+    2013
+   ],
+   [
+    "007",
+    "electronic cigarettes",
+    null,
+    2013
+   ],
+   [
+    "008",
+    "electronic cigarettes",
+    null,
+    2015
+   ],
+   [
+    "009",
+    "electronic cigarettes",
+    2009,
+    2004
+   ],
+   [
+    "010",
+    "electronic cigarettes",
+    2015,
+    2013
+   ],
+   [
+    "011",
+    "electronic cigarettes",
+    2012,
+    2012
+   ],
+   [
+    "012",
+    "electronic cigarettes",
+    null,
+    2013
+   ],
+   [
+    "013",
+    "electronic cigarettes",
+    null,
+    2019
+   ],
+   [
+    "014",
+    "electronic cigarettes",
+    2019,
+    2013
+   ],
+   [
+    "015",
+    "electronic cigarettes",
+    null,
+    2016
+   ],
+   [
+    "016",
+    "electronic cigarettes",
+    2014,
+    2013
+   ],
+   [
+    "017",
+    "electronic cigarettes",
+    null,
+    2017
+   ],
+   [
+    "018",
+    "electronic cigarettes",
+    2014,
+    2013
+   ],
+   [
+    "019",
+    "electronic cigarettes",
+    null,
+    2017
+   ],
+   [
+    "020",
+    "electronic cigarettes",
+    null,
+    2013
+   ],
+   [
+    "021",
+    "electronic cigarettes",
+    2018,
+    2013
+   ],
+   [
+    "022",
+    "electronic cigarettes",
+    null,
+    2017
+   ],
+   [
+    "023",
+    "electronic cigarettes",
+    null,
+    2019
+   ],
+   [
+    "024",
+    "electronic cigarettes",
+    null,
+    2013
+   ],
+   [
+    "025",
+    "electronic cigarettes",
+    2010,
+    2013
+   ],
+   [
+    "026",
+    "electronic cigarettes",
+    null,
+    2013
+   ],
+   [
+    "027",
+    "electronic cigarettes",
+    null,
+    2013
+   ],
+   [
+    "028",
+    "electronic cigarettes",
+    null,
+    2013
+   ],
+   [
+    "029",
+    "electronic cigarettes",
+    2018,
+    2014
+   ],
+   [
+    "030",
+    "electronic cigarettes",
+    2008,
+    2012
+   ],
+   [
+    "031",
+    "electronic cigarettes",
+    2018,
+    2017
+   ],
+   [
+    "032",
+    "electronic cigarettes",
+    2019,
+    2013
+   ],
+   [
+    "033",
+    "electronic cigarettes",
+    null,
+    2014
+   ],
+   [
+    "034",
+    "electronic cigarettes",
+    2007,
+    2008
+   ],
+   [
+    "035",
+    "electronic cigarettes",
+    2008,
+    2010
+   ],
+   [
+    "036",
+    "electronic cigarettes",
+    null,
+    2013
+   ],
+   [
+    "037",
+    "electronic cigarettes",
+    null,
+    2017
+   ],
+   [
+    "038",
+    "electronic cigarettes",
+    null,
+    2013
+   ],
+   [
+    "039",
+    "electronic cigarettes",
+    2014,
+    2013
+   ],
+   [
+    "040",
+    "electronic cigarettes",
+    2014,
+    2014
+   ],
+   [
+    "041",
+    "electronic cigarettes",
+    2012,
+    2013
+   ],
+   [
+    "042",
+    "electronic cigarettes",
+    2018,
+    2013
+   ],
+   [
+    "043",
+    "electronic cigarettes",
+    null,
+    2013
+   ],
+   [
+    "044",
+    "electronic cigarettes",
+    2018,
+    2014
+   ],
+   [
+    "045",
+    "electronic cigarettes",
+    null,
+    2016
+   ],
+   [
+    "001",
+    "energy drinks",
+    2017,
+    2005
+   ],
+   [
+    "002",
+    "energy drinks",
+    null,
+    2010
+   ],
+   [
+    "003",
+    "energy drinks",
+    2007,
+    2000
+   ],
+   [
+    "004",
+    "energy drinks",
+    null,
+    2005
+   ],
+   [
+    "005",
+    "energy drinks",
+    2001,
+    1994
+   ],
+   [
+    "006",
+    "energy drinks",
+    null,
+    2005
+   ],
+   [
+    "007",
+    "energy drinks",
+    null,
+    2006
+   ],
+   [
+    "008",
+    "energy drinks",
+    null,
+    2006
+   ],
+   [
+    "009",
+    "energy drinks",
+    2017,
+    2000
+   ],
+   [
+    "010",
+    "energy drinks",
+    null,
+    2006
+   ],
+   [
+    "011",
+    "energy drinks",
+    2016,
+    2005
+   ],
+   [
+    "012",
+    "energy drinks",
+    null,
+    2005
+   ],
+   [
+    "013",
+    "energy drinks",
+    null,
+    2019
+   ],
+   [
+    "014",
+    "energy drinks",
+    null,
+    2000
+   ],
+   [
+    "015",
+    "energy drinks",
+    null,
+    2006
+   ],
+   [
+    "016",
+    "energy drinks",
+    null,
+    2000
+   ],
+   [
+    "017",
+    "energy drinks",
+    null,
+    2019
+   ],
+   [
+    "018",
+    "energy drinks",
+    2009,
+    2000
+   ],
+   [
+    "019",
+    "energy drinks",
+    null,
+    2019
+   ],
+   [
+    "020",
+    "energy drinks",
+    null,
+    2005
+   ],
+   [
+    "021",
+    "energy drinks",
+    2012,
+    2000
+   ],
+   [
+    "022",
+    "energy drinks",
+    null,
+    2001
+   ],
+   [
+    "023",
+    "energy drinks",
+    null,
+    2019
+   ],
+   [
+    "024",
+    "energy drinks",
+    null,
+    2000
+   ],
+   [
+    "025",
+    "energy drinks",
+    2005,
+    2000
+   ],
+   [
+    "026",
+    "energy drinks",
+    null,
+    2006
+   ],
+   [
+    "027",
+    "energy drinks",
+    null,
+    2001
+   ],
+   [
+    "028",
+    "energy drinks",
+    2008,
+    2000
+   ],
+   [
+    "029",
+    "energy drinks",
+    2004,
+    2000
+   ],
+   [
+    "030",
+    "energy drinks",
+    2004,
+    1998
+   ],
+   [
+    "031",
+    "energy drinks",
+    2015,
+    2001
+   ],
+   [
+    "032",
+    "energy drinks",
+    1999,
+    1995
+   ],
+   [
+    "033",
+    "energy drinks",
+    2006,
+    1999
+   ],
+   [
+    "034",
+    "energy drinks",
+    null,
+    2000
+   ],
+   [
+    "035",
+    "energy drinks",
+    2006,
+    2000
+   ],
+   [
+    "036",
+    "energy drinks",
+    null,
+    2006
+   ],
+   [
+    "037",
+    "energy drinks",
+    null,
+    2007
+   ],
+   [
+    "038",
+    "energy drinks",
+    null,
+    2001
+   ],
+   [
+    "039",
+    "energy drinks",
+    null,
+    2000
+   ],
+   [
+    "040",
+    "energy drinks",
+    null,
+    2006
+   ],
+   [
+    "041",
+    "energy drinks",
+    2008,
+    2000
+   ],
+   [
+    "042",
+    "energy drinks",
+    null,
+    1999
+   ],
+   [
+    "043",
+    "energy drinks",
+    2008,
+    2002
+   ],
+   [
+    "044",
+    "energy drinks",
+    2016,
+    2006
+   ],
+   [
+    "045",
+    "energy drinks",
+    null,
+    2007
+   ],
+   [
+    "001",
+    "gene therapy",
+    1999,
+    1997
+   ],
+   [
+    "002",
+    "gene therapy",
+    null,
+    null
+   ],
+   [
+    "003",
+    "gene therapy",
+    null,
+    null
+   ],
+   [
+    "004",
+    "gene therapy",
+    null,
+    null
+   ],
+   [
+    "005",
+    "gene therapy",
+    1996,
+    1994
+   ],
+   [
+    "006",
+    "gene therapy",
+    null,
+    null
+   ],
+   [
+    "007",
+    "gene therapy",
+    2021,
+    2019
+   ],
+   [
+    "008",
+    "gene therapy",
+    null,
+    null
+   ],
+   [
+    "009",
+    "gene therapy",
+    2004,
+    1997
+   ],
+   [
+    "010",
+    "gene therapy",
+    2018,
+    1997
+   ],
+   [
+    "011",
+    "gene therapy",
+    null,
+    2019
+   ],
+   [
+    "012",
+    "gene therapy",
+    null,
+    null
+   ],
+   [
+    "013",
+    "gene therapy",
+    null,
+    null
+   ],
+   [
+    "014",
+    "gene therapy",
+    null,
+    null
+   ],
+   [
+    "015",
+    "gene therapy",
+    null,
+    null
+   ],
+   [
+    "016",
+    "gene therapy",
+    null,
+    2018
+   ],
+   [
+    "017",
+    "gene therapy",
+    null,
+    2022
+   ],
+   [
+    "018",
+    "gene therapy",
+    null,
+    null
+   ],
+   [
+    "019",
+    "gene therapy",
+    null,
+    2022
+   ],
+   [
+    "020",
+    "gene therapy",
+    null,
+    null
+   ],
+   [
+    "021",
+    "gene therapy",
+    null,
+    null
+   ],
+   [
+    "022",
+    "gene therapy",
+    null,
+    null
+   ],
+   [
+    "023",
+    "gene therapy",
+    null,
+    null
+   ],
+   [
+    "024",
+    "gene therapy",
+    null,
+    null
+   ],
+   [
+    "025",
+    "gene therapy",
+    null,
+    2021
+   ],
+   [
+    "026",
+    "gene therapy",
+    null,
+    null
+   ],
+   [
+    "027",
+    "gene therapy",
+    null,
+    null
+   ],
+   [
+    "028",
+    "gene therapy",
+    null,
+    null
+   ],
+   [
+    "029",
+    "gene therapy",
+    null,
+    null
+   ],
+   [
+    "030",
+    "gene therapy",
+    null,
+    null
+   ],
+   [
+    "031",
+    "gene therapy",
+    null,
+    2000
+   ],
+   [
+    "032",
+    "gene therapy",
+    null,
+    null
+   ],
+   [
+    "033",
+    "gene therapy",
+    null,
+    null
+   ],
+   [
+    "034",
+    "gene therapy",
+    null,
+    null
+   ],
+   [
+    "035",
+    "gene therapy",
+    2017,
+    1998
+   ],
+   [
+    "036",
+    "gene therapy",
+    null,
+    2021
+   ],
+   [
+    "037",
+    "gene therapy",
+    2020,
+    2019
+   ],
+   [
+    "038",
+    "gene therapy",
+    null,
+    null
+   ],
+   [
+    "039",
+    "gene therapy",
+    null,
+    2019
+   ],
+   [
+    "040",
+    "gene therapy",
+    2019,
+    1999
+   ],
+   [
+    "041",
+    "gene therapy",
+    2017,
+    2018
+   ],
+   [
+    "042",
+    "gene therapy",
+    2000,
+    1997
+   ],
+   [
+    "043",
+    "gene therapy",
+    null,
+    null
+   ],
+   [
+    "044",
+    "gene therapy",
+    2013,
+    2002
+   ],
+   [
+    "045",
+    "gene therapy",
+    2020,
+    2012
+   ],
+   [
+    "001",
+    "hard seltzer",
+    null,
+    2025
+   ],
+   [
+    "002",
+    "hard seltzer",
+    null,
+    null
+   ],
+   [
+    "003",
+    "hard seltzer",
+    null,
+    2025
+   ],
+   [
+    "004",
+    "hard seltzer",
+    null,
+    2025
+   ],
+   [
+    "005",
+    "hard seltzer",
+    null,
+    2021
+   ],
+   [
+    "006",
+    "hard seltzer",
+    null,
+    2025
+   ],
+   [
+    "007",
+    "hard seltzer",
+    null,
+    2025
+   ],
+   [
+    "008",
+    "hard seltzer",
+    null,
+    2025
+   ],
+   [
+    "009",
+    "hard seltzer",
+    null,
+    2021
+   ],
+   [
+    "010",
+    "hard seltzer",
+    null,
+    2025
+   ],
+   [
+    "011",
+    "hard seltzer",
+    null,
+    2022
+   ],
+   [
+    "012",
+    "hard seltzer",
+    null,
+    null
+   ],
+   [
+    "013",
+    "hard seltzer",
+    null,
+    null
+   ],
+   [
+    "014",
+    "hard seltzer",
+    null,
+    null
+   ],
+   [
+    "015",
+    "hard seltzer",
+    null,
+    null
+   ],
+   [
+    "016",
+    "hard seltzer",
+    null,
+    2024
+   ],
+   [
+    "017",
+    "hard seltzer",
+    null,
+    null
+   ],
+   [
+    "018",
+    "hard seltzer",
+    null,
+    2025
+   ],
+   [
+    "019",
+    "hard seltzer",
+    null,
+    null
+   ],
+   [
+    "020",
+    "hard seltzer",
+    null,
+    2025
+   ],
+   [
+    "021",
+    "hard seltzer",
+    null,
+    2020
+   ],
+   [
+    "022",
+    "hard seltzer",
+    null,
+    null
+   ],
+   [
+    "023",
+    "hard seltzer",
+    null,
+    null
+   ],
+   [
+    "024",
+    "hard seltzer",
+    null,
+    null
+   ],
+   [
+    "025",
+    "hard seltzer",
+    2020,
+    2019
+   ],
+   [
+    "026",
+    "hard seltzer",
+    null,
+    null
+   ],
+   [
+    "027",
+    "hard seltzer",
+    null,
+    null
+   ],
+   [
+    "028",
+    "hard seltzer",
+    null,
+    2022
+   ],
+   [
+    "029",
+    "hard seltzer",
+    null,
+    2021
+   ],
+   [
+    "030",
+    "hard seltzer",
+    null,
+    2020
+   ],
+   [
+    "031",
+    "hard seltzer",
+    null,
+    2024
+   ],
+   [
+    "032",
+    "hard seltzer",
+    2016,
+    2018
+   ],
+   [
+    "033",
+    "hard seltzer",
+    2016,
+    2016
+   ],
+   [
+    "034",
+    "hard seltzer",
+    null,
+    null
+   ],
+   [
+    "035",
+    "hard seltzer",
+    2021,
+    2020
+   ],
+   [
+    "036",
+    "hard seltzer",
+    null,
+    2022
+   ],
+   [
+    "037",
+    "hard seltzer",
+    null,
+    2025
+   ],
+   [
+    "038",
+    "hard seltzer",
+    null,
+    null
+   ],
+   [
+    "039",
+    "hard seltzer",
+    null,
+    null
+   ],
+   [
+    "040",
+    "hard seltzer",
+    null,
+    null
+   ],
+   [
+    "041",
+    "hard seltzer",
+    2020,
+    2021
+   ],
+   [
+    "042",
+    "hard seltzer",
+    null,
+    null
+   ],
+   [
+    "043",
+    "hard seltzer",
+    2020,
+    2019
+   ],
+   [
+    "044",
+    "hard seltzer",
+    null,
+    null
+   ],
+   [
+    "045",
+    "hard seltzer",
+    null,
+    null
+   ],
+   [
+    "001",
+    "internet",
+    1996,
+    1996
+   ],
+   [
+    "002",
+    "internet",
+    2003,
+    1998
+   ],
+   [
+    "003",
+    "internet",
+    1996,
+    1995
+   ],
+   [
+    "004",
+    "internet",
+    1999,
+    1996
+   ],
+   [
+    "005",
+    "internet",
+    1996,
+    1996
+   ],
+   [
+    "006",
+    "internet",
+    1999,
+    1997
+   ],
+   [
+    "007",
+    "internet",
+    1997,
+    1992
+   ],
+   [
+    "008",
+    "internet",
+    2000,
+    1998
+   ],
+   [
+    "009",
+    "internet",
+    1981,
+    1981
+   ],
+   [
+    "010",
+    "internet",
+    1995,
+    1996
+   ],
+   [
+    "011",
+    "internet",
+    1997,
+    1996
+   ],
+   [
+    "012",
+    "internet",
+    1998,
+    1996
+   ],
+   [
+    "013",
+    "internet",
+    2008,
+    1998
+   ],
+   [
+    "014",
+    "internet",
+    1997,
+    1995
+   ],
+   [
+    "015",
+    "internet",
+    2005,
+    1998
+   ],
+   [
+    "016",
+    "internet",
+    1983,
+    1983
+   ],
+   [
+    "017",
+    "internet",
+    1999,
+    1998
+   ],
+   [
+    "018",
+    "internet",
+    1997,
+    1995
+   ],
+   [
+    "019",
+    "internet",
+    2001,
+    1997
+   ],
+   [
+    "020",
+    "internet",
+    1997,
+    1996
+   ],
+   [
+    "021",
+    "internet",
+    1995,
+    1995
+   ],
+   [
+    "022",
+    "internet",
+    2000,
+    1998
+   ],
+   [
+    "023",
+    "internet",
+    2017,
+    1998
+   ],
+   [
+    "024",
+    "internet",
+    1998,
+    1996
+   ],
+   [
+    "025",
+    "internet",
+    1993,
+    1995
+   ],
+   [
+    "026",
+    "internet",
+    1997,
+    1996
+   ],
+   [
+    "027",
+    "internet",
+    2003,
+    1997
+   ],
+   [
+    "028",
+    "internet",
+    1994,
+    1994
+   ],
+   [
+    "029",
+    "internet",
+    1997,
+    1998
+   ],
+   [
+    "030",
+    "internet",
+    1996,
+    1995
+   ],
+   [
+    "031",
+    "internet",
+    1997,
+    1998
+   ],
+   [
+    "032",
+    "internet",
+    2002,
+    1997
+   ],
+   [
+    "033",
+    "internet",
+    2007,
+    1998
+   ],
+   [
+    "034",
+    "internet",
+    2009,
+    1998
+   ],
+   [
+    "035",
+    "internet",
+    1981,
+    1980
+   ],
+   [
+    "036",
+    "internet",
+    1985,
+    1985
+   ],
+   [
+    "037",
+    "internet",
+    1992,
+    1991
+   ],
+   [
+    "038",
+    "internet",
+    1983,
+    1985
+   ],
+   [
+    "039",
+    "internet",
+    1991,
+    1992
+   ],
+   [
+    "040",
+    "internet",
+    1994,
+    1995
+   ],
+   [
+    "041",
+    "internet",
+    1986,
+    1986
+   ],
+   [
+    "042",
+    "internet",
+    1974,
+    1976
+   ],
+   [
+    "043",
+    "internet",
+    1997,
+    2000
+   ],
+   [
+    "044",
+    "internet",
+    1997,
+    1999
+   ],
+   [
+    "045",
+    "internet",
+    1997,
+    1999
+   ],
+   [
+    "001",
+    "kombucha",
+    null,
+    2020
+   ],
+   [
+    "002",
+    "kombucha",
+    null,
+    null
+   ],
+   [
+    "003",
+    "kombucha",
+    null,
+    2018
+   ],
+   [
+    "004",
+    "kombucha",
+    null,
+    2021
+   ],
+   [
+    "005",
+    "kombucha",
+    2019,
+    2015
+   ],
+   [
+    "006",
+    "kombucha",
+    null,
+    null
+   ],
+   [
+    "007",
+    "kombucha",
+    null,
+    null
+   ],
+   [
+    "008",
+    "kombucha",
+    null,
+    2024
+   ],
+   [
+    "009",
+    "kombucha",
+    null,
+    2018
+   ],
+   [
+    "010",
+    "kombucha",
+    null,
+    null
+   ],
+   [
+    "011",
+    "kombucha",
+    null,
+    null
+   ],
+   [
+    "012",
+    "kombucha",
+    null,
+    null
+   ],
+   [
+    "013",
+    "kombucha",
+    null,
+    null
+   ],
+   [
+    "014",
+    "kombucha",
+    null,
+    null
+   ],
+   [
+    "015",
+    "kombucha",
+    null,
+    null
+   ],
+   [
+    "016",
+    "kombucha",
+    null,
+    2018
+   ],
+   [
+    "017",
+    "kombucha",
+    null,
+    null
+   ],
+   [
+    "018",
+    "kombucha",
+    null,
+    2018
+   ],
+   [
+    "019",
+    "kombucha",
+    null,
+    null
+   ],
+   [
+    "020",
+    "kombucha",
+    null,
+    null
+   ],
+   [
+    "021",
+    "kombucha",
+    null,
+    2015
+   ],
+   [
+    "022",
+    "kombucha",
+    null,
+    null
+   ],
+   [
+    "023",
+    "kombucha",
+    null,
+    null
+   ],
+   [
+    "024",
+    "kombucha",
+    null,
+    null
+   ],
+   [
+    "025",
+    "kombucha",
+    2017,
+    2017
+   ],
+   [
+    "026",
+    "kombucha",
+    null,
+    null
+   ],
+   [
+    "027",
+    "kombucha",
+    null,
+    null
+   ],
+   [
+    "028",
+    "kombucha",
+    null,
+    null
+   ],
+   [
+    "029",
+    "kombucha",
+    2016,
+    2015
+   ],
+   [
+    "030",
+    "kombucha",
+    2010,
+    2010
+   ],
+   [
+    "031",
+    "kombucha",
+    null,
+    2015
+   ],
+   [
+    "032",
+    "kombucha",
+    2013,
+    2015
+   ],
+   [
+    "033",
+    "kombucha",
+    2017,
+    2015
+   ],
+   [
+    "034",
+    "kombucha",
+    null,
+    null
+   ],
+   [
+    "035",
+    "kombucha",
+    2016,
+    2015
+   ],
+   [
+    "036",
+    "kombucha",
+    null,
+    null
+   ],
+   [
+    "037",
+    "kombucha",
+    null,
+    null
+   ],
+   [
+    "038",
+    "kombucha",
+    null,
+    null
+   ],
+   [
+    "039",
+    "kombucha",
+    null,
+    2020
+   ],
+   [
+    "040",
+    "kombucha",
+    null,
+    2020
+   ],
+   [
+    "041",
+    "kombucha",
+    null,
+    2018
+   ],
+   [
+    "042",
+    "kombucha",
+    null,
+    2021
+   ],
+   [
+    "043",
+    "kombucha",
+    2015,
+    2015
+   ],
+   [
+    "044",
+    "kombucha",
+    null,
+    2019
+   ],
+   [
+    "045",
+    "kombucha",
+    null,
+    null
+   ],
+   [
+    "001",
+    "mobile apps",
+    2020,
+    2016
+   ],
+   [
+    "002",
+    "mobile apps",
+    null,
+    2016
+   ],
+   [
+    "003",
+    "mobile apps",
+    2014,
+    2011
+   ],
+   [
+    "004",
+    "mobile apps",
+    null,
+    2014
+   ],
+   [
+    "005",
+    "mobile apps",
+    2013,
+    2012
+   ],
+   [
+    "006",
+    "mobile apps",
+    2014,
+    2012
+   ],
+   [
+    "007",
+    "mobile apps",
+    2013,
+    2008
+   ],
+   [
+    "008",
+    "mobile apps",
+    null,
+    2014
+   ],
+   [
+    "009",
+    "mobile apps",
+    2000,
+    1998
+   ],
+   [
+    "010",
+    "mobile apps",
+    2013,
+    2010
+   ],
+   [
+    "011",
+    "mobile apps",
+    2013,
+    2008
+   ],
+   [
+    "012",
+    "mobile apps",
+    2014,
+    2008
+   ],
+   [
+    "013",
+    "mobile apps",
+    null,
+    2018
+   ],
+   [
+    "014",
+    "mobile apps",
+    2013,
+    2010
+   ],
+   [
+    "015",
+    "mobile apps",
+    null,
+    2014
+   ],
+   [
+    "016",
+    "mobile apps",
+    2007,
+    2000
+   ],
+   [
+    "017",
+    "mobile apps",
+    null,
+    2014
+   ],
+   [
+    "018",
+    "mobile apps",
+    2015,
+    2011
+   ],
+   [
+    "019",
+    "mobile apps",
+    null,
+    2015
+   ],
+   [
+    "020",
+    "mobile apps",
+    2014,
+    2012
+   ],
+   [
+    "021",
+    "mobile apps",
+    2015,
+    2011
+   ],
+   [
+    "022",
+    "mobile apps",
+    2025,
+    2014
+   ],
+   [
+    "023",
+    "mobile apps",
+    null,
+    null
+   ],
+   [
+    "024",
+    "mobile apps",
+    2018,
+    2012
+   ],
+   [
+    "025",
+    "mobile apps",
+    2007,
+    2007
+   ],
+   [
+    "026",
+    "mobile apps",
+    null,
+    2012
+   ],
+   [
+    "027",
+    "mobile apps",
+    2025,
+    2012
+   ],
+   [
+    "028",
+    "mobile apps",
+    2012,
+    2006
+   ],
+   [
+    "029",
+    "mobile apps",
+    2021,
+    2013
+   ],
+   [
+    "030",
+    "mobile apps",
+    2018,
+    2012
+   ],
+   [
+    "031",
+    "mobile apps",
+    null,
+    2016
+   ],
+   [
+    "032",
+    "mobile apps",
+    2020,
+    2011
+   ],
+   [
+    "033",
+    "mobile apps",
+    null,
+    2014
+   ],
+   [
+    "034",
+    "mobile apps",
+    null,
+    2013
+   ],
+   [
+    "035",
+    "mobile apps",
+    2005,
+    2000
+   ],
+   [
+    "036",
+    "mobile apps",
+    2006,
+    2001
+   ],
+   [
+    "037",
+    "mobile apps",
+    2011,
+    2000
+   ],
+   [
+    "038",
+    "mobile apps",
+    2000,
+    2000
+   ],
+   [
+    "039",
+    "mobile apps",
+    2010,
+    2010
+   ],
+   [
+    "040",
+    "mobile apps",
+    2013,
+    2008
+   ],
+   [
+    "041",
+    "mobile apps",
+    2006,
+    2000
+   ],
+   [
+    "042",
+    "mobile apps",
+    2000,
+    2000
+   ],
+   [
+    "043",
+    "mobile apps",
+    2010,
+    2010
+   ],
+   [
+    "044",
+    "mobile apps",
+    2010,
+    2009
+   ],
+   [
+    "045",
+    "mobile apps",
+    2007,
+    2008
+   ],
+   [
+    "001",
+    "nanotechnology",
+    2001,
+    2000
+   ],
+   [
+    "002",
+    "nanotechnology",
+    null,
+    2009
+   ],
+   [
+    "003",
+    "nanotechnology",
+    2023,
+    2020
+   ],
+   [
+    "004",
+    "nanotechnology",
+    null,
+    2021
+   ],
+   [
+    "005",
+    "nanotechnology",
+    2006,
+    2000
+   ],
+   [
+    "006",
+    "nanotechnology",
+    null,
+    2004
+   ],
+   [
+    "007",
+    "nanotechnology",
+    null,
+    2007
+   ],
+   [
+    "008",
+    "nanotechnology",
+    null,
+    null
+   ],
+   [
+    "009",
+    "nanotechnology",
+    2002,
+    2001
+   ],
+   [
+    "010",
+    "nanotechnology",
+    null,
+    2000
+   ],
+   [
+    "011",
+    "nanotechnology",
+    2014,
+    2008
+   ],
+   [
+    "012",
+    "nanotechnology",
+    null,
+    2019
+   ],
+   [
+    "013",
+    "nanotechnology",
+    null,
+    null
+   ],
+   [
+    "014",
+    "nanotechnology",
+    null,
+    null
+   ],
+   [
+    "015",
+    "nanotechnology",
+    null,
+    null
+   ],
+   [
+    "016",
+    "nanotechnology",
+    2002,
+    2001
+   ],
+   [
+    "017",
+    "nanotechnology",
+    null,
+    2007
+   ],
+   [
+    "018",
+    "nanotechnology",
+    null,
+    2019
+   ],
+   [
+    "019",
+    "nanotechnology",
+    null,
+    2021
+   ],
+   [
+    "020",
+    "nanotechnology",
+    null,
+    null
+   ],
+   [
+    "021",
+    "nanotechnology",
+    null,
+    2019
+   ],
+   [
+    "022",
+    "nanotechnology",
+    null,
+    2025
+   ],
+   [
+    "023",
+    "nanotechnology",
+    null,
+    null
+   ],
+   [
+    "024",
+    "nanotechnology",
+    null,
+    2020
+   ],
+   [
+    "025",
+    "nanotechnology",
+    null,
+    2017
+   ],
+   [
+    "026",
+    "nanotechnology",
+    null,
+    null
+   ],
+   [
+    "027",
+    "nanotechnology",
+    null,
+    null
+   ],
+   [
+    "028",
+    "nanotechnology",
+    null,
+    null
+   ],
+   [
+    "029",
+    "nanotechnology",
+    null,
+    null
+   ],
+   [
+    "030",
+    "nanotechnology",
+    null,
+    null
+   ],
+   [
+    "031",
+    "nanotechnology",
+    null,
+    null
+   ],
+   [
+    "032",
+    "nanotechnology",
+    null,
+    null
+   ],
+   [
+    "033",
+    "nanotechnology",
+    null,
+    null
+   ],
+   [
+    "034",
+    "nanotechnology",
+    null,
+    null
+   ],
+   [
+    "035",
+    "nanotechnology",
+    2001,
+    2000
+   ],
+   [
+    "036",
+    "nanotechnology",
+    2019,
+    2000
+   ],
+   [
+    "037",
+    "nanotechnology",
+    null,
+    2007
+   ],
+   [
+    "038",
+    "nanotechnology",
+    null,
+    2018
+   ],
+   [
+    "039",
+    "nanotechnology",
+    null,
+    2021
+   ],
+   [
+    "040",
+    "nanotechnology",
+    2006,
+    2004
+   ],
+   [
+    "041",
+    "nanotechnology",
+    2002,
+    2000
+   ],
+   [
+    "042",
+    "nanotechnology",
+    2000,
+    1999
+   ],
+   [
+    "043",
+    "nanotechnology",
+    null,
+    null
+   ],
+   [
+    "044",
+    "nanotechnology",
+    2019,
+    2006
+   ],
+   [
+    "045",
+    "nanotechnology",
+    2019,
+    2007
+   ],
+   [
+    "001",
+    "plant-based milk",
+    null,
+    2013
+   ],
+   [
+    "002",
+    "plant-based milk",
+    null,
+    2013
+   ],
+   [
+    "003",
+    "plant-based milk",
+    2008,
+    1998
+   ],
+   [
+    "004",
+    "plant-based milk",
+    null,
+    2013
+   ],
+   [
+    "005",
+    "plant-based milk",
+    2016,
+    2000
+   ],
+   [
+    "006",
+    "plant-based milk",
+    null,
+    2013
+   ],
+   [
+    "007",
+    "plant-based milk",
+    null,
+    2013
+   ],
+   [
+    "008",
+    "plant-based milk",
+    null,
+    2013
+   ],
+   [
+    "009",
+    "plant-based milk",
+    null,
+    2005
+   ],
+   [
+    "010",
+    "plant-based milk",
+    null,
+    2013
+   ],
+   [
+    "011",
+    "plant-based milk",
+    null,
+    2013
+   ],
+   [
+    "012",
+    "plant-based milk",
+    null,
+    2013
+   ],
+   [
+    "013",
+    "plant-based milk",
+    null,
+    null
+   ],
+   [
+    "014",
+    "plant-based milk",
+    null,
+    2005
+   ],
+   [
+    "015",
+    "plant-based milk",
+    null,
+    2021
+   ],
+   [
+    "016",
+    "plant-based milk",
+    null,
+    2005
+   ],
+   [
+    "017",
+    "plant-based milk",
+    null,
+    null
+   ],
+   [
+    "018",
+    "plant-based milk",
+    null,
+    2005
+   ],
+   [
+    "019",
+    "plant-based milk",
+    null,
+    2019
+   ],
+   [
+    "020",
+    "plant-based milk",
+    null,
+    2013
+   ],
+   [
+    "021",
+    "plant-based milk",
+    null,
+    2005
+   ],
+   [
+    "022",
+    "plant-based milk",
+    null,
+    2013
+   ],
+   [
+    "023",
+    "plant-based milk",
+    null,
+    2019
+   ],
+   [
+    "024",
+    "plant-based milk",
+    null,
+    2011
+   ],
+   [
+    "025",
+    "plant-based milk",
+    2017,
+    2005
+   ],
+   [
+    "026",
+    "plant-based milk",
+    null,
+    2013
+   ],
+   [
+    "027",
+    "plant-based milk",
+    null,
+    2013
+   ],
+   [
+    "028",
+    "plant-based milk",
+    null,
+    2011
+   ],
+   [
+    "029",
+    "plant-based milk",
+    2009,
+    1997
+   ],
+   [
+    "030",
+    "plant-based milk",
+    2012,
+    2000
+   ],
+   [
+    "031",
+    "plant-based milk",
+    2012,
+    2010
+   ],
+   [
+    "032",
+    "plant-based milk",
+    2010,
+    1998
+   ],
+   [
+    "033",
+    "plant-based milk",
+    null,
+    2005
+   ],
+   [
+    "034",
+    "plant-based milk",
+    null,
+    2019
+   ],
+   [
+    "035",
+    "plant-based milk",
+    2016,
+    2010
+   ],
+   [
+    "036",
+    "plant-based milk",
+    null,
+    2013
+   ],
+   [
+    "037",
+    "plant-based milk",
+    null,
+    2020
+   ],
+   [
+    "038",
+    "plant-based milk",
+    null,
+    2013
+   ],
+   [
+    "039",
+    "plant-based milk",
+    null,
+    2017
+   ],
+   [
+    "040",
+    "plant-based milk",
+    null,
+    2019
+   ],
+   [
+    "041",
+    "plant-based milk",
+    null,
+    2011
+   ],
+   [
+    "042",
+    "plant-based milk",
+    null,
+    2013
+   ],
+   [
+    "043",
+    "plant-based milk",
+    2016,
+    2012
+   ],
+   [
+    "044",
+    "plant-based milk",
+    null,
+    2008
+   ],
+   [
+    "045",
+    "plant-based milk",
+    null,
+    2013
+   ],
+   [
+    "001",
+    "social media",
+    2021,
+    2015
+   ],
+   [
+    "002",
+    "social media",
+    null,
+    2017
+   ],
+   [
+    "003",
+    "social media",
+    2015,
+    2010
+   ],
+   [
+    "004",
+    "social media",
+    2020,
+    2012
+   ],
+   [
+    "005",
+    "social media",
+    2015,
+    2008
+   ],
+   [
+    "006",
+    "social media",
+    null,
+    2010
+   ],
+   [
+    "007",
+    "social media",
+    2016,
+    2010
+   ],
+   [
+    "008",
+    "social media",
+    null,
+    2009
+   ],
+   [
+    "009",
+    "social media",
+    2003,
+    2004
+   ],
+   [
+    "010",
+    "social media",
+    2012,
+    2011
+   ],
+   [
+    "011",
+    "social media",
+    2017,
+    2009
+   ],
+   [
+    "012",
+    "social media",
+    2019,
+    2007
+   ],
+   [
+    "013",
+    "social media",
+    null,
+    2021
+   ],
+   [
+    "014",
+    "social media",
+    2011,
+    2006
+   ],
+   [
+    "015",
+    "social media",
+    null,
+    2008
+   ],
+   [
+    "016",
+    "social media",
+    2005,
+    2006
+   ],
+   [
+    "017",
+    "social media",
+    null,
+    2015
+   ],
+   [
+    "018",
+    "social media",
+    2009,
+    2007
+   ],
+   [
+    "019",
+    "social media",
+    null,
+    2013
+   ],
+   [
+    "020",
+    "social media",
+    2011,
+    2009
+   ],
+   [
+    "021",
+    "social media",
+    2011,
+    2009
+   ],
+   [
+    "022",
+    "social media",
+    null,
+    2018
+   ],
+   [
+    "023",
+    "social media",
+    null,
+    2020
+   ],
+   [
+    "024",
+    "social media",
+    2019,
+    2006
+   ],
+   [
+    "025",
+    "social media",
+    2007,
+    2006
+   ],
+   [
+    "026",
+    "social media",
+    2017,
+    2012
+   ],
+   [
+    "027",
+    "social media",
+    null,
+    2009
+   ],
+   [
+    "028",
+    "social media",
+    2009,
+    2006
+   ],
+   [
+    "029",
+    "social media",
+    null,
+    2011
+   ],
+   [
+    "030",
+    "social media",
+    2020,
+    2009
+   ],
+   [
+    "031",
+    "social media",
+    null,
+    2011
+   ],
+   [
+    "032",
+    "social media",
+    null,
+    2009
+   ],
+   [
+    "033",
+    "social media",
+    null,
+    2012
+   ],
+   [
+    "034",
+    "social media",
+    null,
+    2014
+   ],
+   [
+    "035",
+    "social media",
+    2001,
+    2000
+   ],
+   [
+    "036",
+    "social media",
+    2006,
+    2005
+   ],
+   [
+    "037",
+    "social media",
+    2009,
+    2006
+   ],
+   [
+    "038",
+    "social media",
+    2002,
+    2004
+   ],
+   [
+    "039",
+    "social media",
+    2007,
+    2005
+   ],
+   [
+    "040",
+    "social media",
+    2010,
+    2006
+   ],
+   [
+    "041",
+    "social media",
+    2002,
+    2004
+   ],
+   [
+    "042",
+    "social media",
+    1999,
+    2000
+   ],
+   [
+    "043",
+    "social media",
+    2008,
+    2005
+   ],
+   [
+    "044",
+    "social media",
+    2006,
+    2006
+   ],
+   [
+    "045",
+    "social media",
+    2001,
+    2003
+   ],
+   [
+    "001",
+    "virtual reality",
+    null,
+    2001
+   ],
+   [
+    "002",
+    "virtual reality",
+    null,
+    2016
+   ],
+   [
+    "003",
+    "virtual reality",
+    2020,
+    1997
+   ],
+   [
+    "004",
+    "virtual reality",
+    null,
+    2016
+   ],
+   [
+    "005",
+    "virtual reality",
+    null,
+    2000
+   ],
+   [
+    "006",
+    "virtual reality",
+    null,
+    1997
+   ],
+   [
+    "007",
+    "virtual reality",
+    2017,
+    2014
+   ],
+   [
+    "008",
+    "virtual reality",
+    null,
+    1998
+   ],
+   [
+    "009",
+    "virtual reality",
+    1991,
+    1992
+   ],
+   [
+    "010",
+    "virtual reality",
+    2015,
+    1999
+   ],
+   [
+    "011",
+    "virtual reality",
+    2021,
+    1998
+   ],
+   [
+    "012",
+    "virtual reality",
+    2018,
+    1999
+   ],
+   [
+    "013",
+    "virtual reality",
+    null,
+    2016
+   ],
+   [
+    "014",
+    "virtual reality",
+    2019,
+    1995
+   ],
+   [
+    "015",
+    "virtual reality",
+    null,
+    2000
+   ],
+   [
+    "016",
+    "virtual reality",
+    1995,
+    1994
+   ],
+   [
+    "017",
+    "virtual reality",
+    null,
+    2016
+   ],
+   [
+    "018",
+    "virtual reality",
+    2018,
+    1995
+   ],
+   [
+    "019",
+    "virtual reality",
+    null,
+    2018
+   ],
+   [
+    "020",
+    "virtual reality",
+    2017,
+    1997
+   ],
+   [
+    "021",
+    "virtual reality",
+    2018,
+    1996
+   ],
+   [
+    "022",
+    "virtual reality",
+    null,
+    2018
+   ],
+   [
+    "023",
+    "virtual reality",
+    null,
+    2022
+   ],
+   [
+    "024",
+    "virtual reality",
+    2021,
+    1997
+   ],
+   [
+    "025",
+    "virtual reality",
+    1994,
+    1994
+   ],
+   [
+    "026",
+    "virtual reality",
+    null,
+    1997
+   ],
+   [
+    "027",
+    "virtual reality",
+    null,
+    1998
+   ],
+   [
+    "028",
+    "virtual reality",
+    1993,
+    1992
+   ],
+   [
+    "029",
+    "virtual reality",
+    null,
+    1999
+   ],
+   [
+    "030",
+    "virtual reality",
+    null,
+    1997
+   ],
+   [
+    "031",
+    "virtual reality",
+    null,
+    2017
+   ],
+   [
+    "032",
+    "virtual reality",
+    null,
+    1999
+   ],
+   [
+    "033",
+    "virtual reality",
+    null,
+    2001
+   ],
+   [
+    "034",
+    "virtual reality",
+    null,
+    1998
+   ],
+   [
+    "035",
+    "virtual reality",
+    1995,
+    1996
+   ],
+   [
+    "036",
+    "virtual reality",
+    2010,
+    1999
+   ],
+   [
+    "037",
+    "virtual reality",
+    2010,
+    1999
+   ],
+   [
+    "038",
+    "virtual reality",
+    2006,
+    1995
+   ],
+   [
+    "039",
+    "virtual reality",
+    2020,
+    1999
+   ],
+   [
+    "040",
+    "virtual reality",
+    2016,
+    2000
+   ],
+   [
+    "041",
+    "virtual reality",
+    1993,
+    1993
+   ],
+   [
+    "042",
+    "virtual reality",
+    1994,
+    1994
+   ],
+   [
+    "043",
+    "virtual reality",
+    2014,
+    2004
+   ],
+   [
+    "044",
+    "virtual reality",
+    2014,
+    2007
+   ],
+   [
+    "045",
+    "virtual reality",
+    2010,
+    2006
+   ]
+  ]
+ },
+ "fit": {
+  "filing_dates_paper_rows": {
+   "coef": {
+    "pioneer": {
+     "b": -2.0348196788715254,
+     "se_owner": 2.9704135545614947,
+     "se_cell": 2.350338487087147,
+     "se_2way_cell": 2.825959682197869,
+     "se_cfy": 2.250759531501887,
+     "se_2way_cfy": 2.2533928164689563,
+     "se_ct": 2.0467090971685127,
+     "se_2way_ct": 2.1569722489003933
+    },
+    "follower": {
+     "b": -0.07020520843684251,
+     "se_owner": 1.1002307163744611,
+     "se_cell": 1.0836549966194176,
+     "se_2way_cell": 1.1505499558409367,
+     "se_cfy": 1.203504588068572,
+     "se_2way_cfy": 1.2322378044906421,
+     "se_ct": 1.0712820302561858,
+     "se_2way_ct": 1.099557061440357
+    }
+   },
+   "info": {
+    "n": 380337,
+    "k": 25,
+    "clusters": {
+     "owner": 214326,
+     "cell": 559,
+     "owner_x_cell": 294842,
+     "cfy": 686,
+     "owner_x_cfy": 288806,
+     "ct": 695,
+     "owner_x_ct": 255576
+    },
+    "neg_eig": {
+     "cell": 0,
+     "cfy": 0,
+     "ct": 1
+    }
+   },
+   "n": 380337,
+   "n_levels": [
+    864,
+    5934,
+    373539
+   ],
+   "mean_y": 40.13151494595582
+  },
+  "filing_dates_same_rows": {
+   "coef": {
+    "pioneer": {
+     "b": -1.852822801159771,
+     "se_owner": 3.479699078050478,
+     "se_cell": 2.6318463155796086,
+     "se_2way_cell": 3.253508520843077,
+     "se_cfy": 2.447320013156659,
+     "se_2way_cfy": 2.4367690209718518,
+     "se_ct": 2.008600071664229,
+     "se_2way_ct": 2.1947680741727633
+    },
+    "follower": {
+     "b": 0.0653026529609579,
+     "se_owner": 1.1756479500628585,
+     "se_cell": 1.17264544568535,
+     "se_2way_cell": 1.2417676912380227,
+     "se_cfy": 1.2852341804753196,
+     "se_2way_cfy": 1.3107813293955144,
+     "se_ct": 1.1469959989019771,
+     "se_2way_ct": 1.1779671036821138
+    }
+   },
+   "info": {
+    "n": 310115,
+    "k": 24,
+    "clusters": {
+     "owner": 179912,
+     "cell": 526,
+     "owner_x_cell": 243351,
+     "cfy": 636,
+     "owner_x_cfy": 238800,
+     "ct": 634,
+     "owner_x_ct": 213767
+    },
+    "neg_eig": {
+     "cell": 0,
+     "cfy": 0,
+     "ct": 1
+    }
+   },
+   "n": 310115,
+   "n_levels": [
+    708,
+    5207,
+    304200
+   ],
+   "mean_y": 37.66860680715219
+  },
+  "first_use_dates": {
+   "coef": {
+    "pioneer": {
+     "b": 12.796607630673645,
+     "se_owner": 2.2334432551403056,
+     "se_cell": 2.2021595078516185,
+     "se_2way_cell": 2.3656797488843653,
+     "se_cfy": 2.1224278042432623,
+     "se_2way_cfy": 2.2437345063446643,
+     "se_ct": 2.5907075800919928,
+     "se_2way_ct": 2.641401800094181
+    },
+    "follower": {
+     "b": 7.305172051246597,
+     "se_owner": 1.0635617568514195,
+     "se_cell": 1.1972248945975295,
+     "se_2way_cell": 1.2572582700841906,
+     "se_cfy": 1.095512074328593,
+     "se_2way_cfy": 1.1489707175470463,
+     "se_ct": 1.071445379670932,
+     "se_2way_ct": 1.112945823987243
+    }
+   },
+   "info": {
+    "n": 310115,
+    "k": 24,
+    "clusters": {
+     "owner": 179912,
+     "cell": 526,
+     "owner_x_cell": 243351,
+     "cfy": 636,
+     "owner_x_cfy": 238800,
+     "ct": 634,
+     "owner_x_ct": 213767
+    },
+    "neg_eig": {
+     "cell": 0,
+     "cfy": 0,
+     "ct": 1
+    }
+   },
+   "n": 310115,
+   "n_levels": [
+    1009,
+    5226,
+    303880
+   ],
+   "mean_y": 37.66860680715219
+  },
+  "first_use_dates_all_claims": {
+   "coef": {
+    "pioneer": {
+     "b": 30.462881001886824,
+     "se_owner": 0.6888651030459225,
+     "se_cell": 0.812271443481297,
+     "se_2way_cell": 0.8422979988438123,
+     "se_cfy": 0.7474522327117333,
+     "se_2way_cfy": 0.7730274396133345,
+     "se_ct": 1.0740374737207248,
+     "se_2way_ct": 1.086905825969937
+    },
+    "follower": {
+     "b": 17.052921715087262,
+     "se_owner": 0.7392315471170869,
+     "se_cell": 0.9113881521281165,
+     "se_2way_cell": 0.9399665030444618,
+     "se_cfy": 0.9265110147527686,
+     "se_2way_cfy": 0.949420143701283,
+     "se_ct": 1.3414346276755684,
+     "se_2way_ct": 1.3524895487097162
+    }
+   },
+   "info": {
+    "n": 351056,
+    "k": 24,
+    "clusters": {
+     "owner": 198837,
+     "cell": 534,
+     "owner_x_cell": 273295,
+     "cfy": 647,
+     "owner_x_cfy": 267789,
+     "ct": 656,
+     "owner_x_ct": 237425
+    },
+    "neg_eig": {
+     "cell": 0,
+     "cfy": 0,
+     "ct": 1
+    }
+   },
+   "n": 351056,
+   "n_levels": [
+    6412,
+    8017,
+    336627
+   ],
+   "mean_y": 40.63454263707215
+  },
+  "first_use_invention": {
+   "coef": {
+    "pioneer": {
+     "b": 0.6085004789525302,
+     "se_owner": 4.052702809694153,
+     "se_cell": 3.7286773961966357,
+     "se_2way_cell": 3.9230412875859946,
+     "se_cfy": 3.6212383681418614,
+     "se_2way_cfy": 3.792394044029265,
+     "se_ct": 4.121247217446017,
+     "se_2way_ct": 4.210168233562873
+    },
+    "follower": {
+     "b": 2.994959652813077,
+     "se_owner": 2.8688173039297453,
+     "se_cell": 2.5610776335169265,
+     "se_2way_cell": 2.759229685391608,
+     "se_cfy": 2.7918738746449843,
+     "se_2way_cfy": 2.985074841217702,
+     "se_ct": 3.391417301988278,
+     "se_2way_ct": 3.4925965209813206
+    }
+   },
+   "info": {
+    "n": 7432,
+    "k": 18,
+    "clusters": {
+     "owner": 5323,
+     "cell": 275,
+     "owner_x_cell": 6162,
+     "cfy": 322,
+     "owner_x_cfy": 6104,
+     "ct": 224,
+     "owner_x_ct": 5817
+    },
+    "neg_eig": {
+     "cell": 1,
+     "cfy": 0,
+     "ct": 0
+    }
+   },
+   "n": 7432,
+   "n_levels": [
+    453,
+    1207,
+    5772
+   ],
+   "mean_y": 37.7421959095802
+  },
+  "filing_same_rows_invention": {
+   "coef": {
+    "pioneer": {
+     "b": -15.237747917971873,
+     "se_owner": 6.5135745122329025,
+     "se_cell": 6.439897153292546,
+     "se_2way_cell": 6.680616818121489,
+     "se_cfy": 6.859529271036266,
+     "se_2way_cfy": 6.757223069150813,
+     "se_ct": 5.522214849613909,
+     "se_2way_ct": 5.694443703157842
+    },
+    "follower": {
+     "b": -5.165490961599511,
+     "se_owner": 3.291369240913318,
+     "se_cell": 2.8882821572926276,
+     "se_2way_cell": 3.0972041127902084,
+     "se_cfy": 2.918749844773534,
+     "se_2way_cfy": 3.0547238685511235,
+     "se_ct": 3.425302276844762,
+     "se_2way_ct": 3.5126756530111938
+    }
+   },
+   "info": {
+    "n": 7432,
+    "k": 18,
+    "clusters": {
+     "owner": 5323,
+     "cell": 275,
+     "owner_x_cell": 6162,
+     "cfy": 322,
+     "owner_x_cfy": 6104,
+     "ct": 224,
+     "owner_x_ct": 5817
+    },
+    "neg_eig": {
+     "cell": 0,
+     "cfy": 0,
+     "ct": 0
+    }
+   },
+   "n": 7432,
+   "n_levels": [
+    148,
+    959,
+    6325
+   ],
+   "mean_y": 37.7421959095802
+  },
+  "first_use_consumer": {
+   "coef": {
+    "pioneer": {
+     "b": 21.400492998205593,
+     "se_owner": 4.8551507298479,
+     "se_cell": 4.855631209425615,
+     "se_2way_cell": 5.3854460130013235,
+     "se_cfy": 4.562632133780037,
+     "se_2way_cfy": 4.946704178973088,
+     "se_ct": 5.054853076017685,
+     "se_2way_ct": 5.201014015029795
+    },
+    "follower": {
+     "b": 8.85298128218943,
+     "se_owner": 2.3358613920226805,
+     "se_cell": 1.9646887338792929,
+     "se_2way_cell": 2.221616117264883,
+     "se_cfy": 1.7178721345495274,
+     "se_2way_cfy": 1.8763600230260438,
+     "se_ct": 1.2668964063561534,
+     "se_2way_ct": 1.4226754820129528
+    }
+   },
+   "info": {
+    "n": 8816,
+    "k": 19,
+    "clusters": {
+     "owner": 4942,
+     "cell": 170,
+     "owner_x_cell": 6351,
+     "cfy": 185,
+     "owner_x_cfy": 6213,
+     "ct": 98,
+     "owner_x_ct": 5429
+    },
+    "neg_eig": {
+     "cell": 2,
+     "cfy": 0,
+     "ct": 2
+    }
+   },
+   "n": 8816,
+   "n_levels": [
+    346,
+    2001,
+    6469
+   ],
+   "mean_y": 30.353901996370237
+  },
+  "filing_same_rows_consumer": {
+   "coef": {
+    "pioneer": {
+     "b": 7.285519489249873,
+     "se_owner": 8.624206007084004,
+     "se_cell": 3.622927335654724,
+     "se_2way_cell": 7.2991558680163715,
+     "se_cfy": 3.5893814765139407,
+     "se_2way_cfy": 5.547167436776371,
+     "se_ct": 1.974838143350434,
+     "se_2way_ct": 5.168436623275361
+    },
+    "follower": {
+     "b": 7.186688795867604,
+     "se_owner": 3.8686275880152623,
+     "se_cell": 2.1351987823675627,
+     "se_2way_cell": 2.83093511617615,
+     "se_cfy": 1.8142442223814763,
+     "se_2way_cfy": 2.5468773657536943,
+     "se_ct": 2.2298625459923898,
+     "se_2way_ct": 2.8228658139570304
+    }
+   },
+   "info": {
+    "n": 8816,
+    "k": 19,
+    "clusters": {
+     "owner": 4942,
+     "cell": 170,
+     "owner_x_cell": 6351,
+     "cfy": 185,
+     "owner_x_cfy": 6213,
+     "ct": 98,
+     "owner_x_ct": 5429
+    },
+    "neg_eig": {
+     "cell": 2,
+     "cfy": 1,
+     "ct": 3
+    }
+   },
+   "n": 8816,
+   "n_levels": [
+    458,
+    1720,
+    6638
+   ],
+   "mean_y": 30.353901996370237
+  },
+  "first_use_gpt": {
+   "coef": {
+    "pioneer": {
+     "b": 14.802486569991707,
+     "se_owner": 3.4915555262694156,
+     "se_cell": 3.623183878665226,
+     "se_2way_cell": 3.749578601455883,
+     "se_cfy": 3.1429423361072297,
+     "se_2way_cfy": 3.2360750697259655,
+     "se_ct": 4.281323967325478,
+     "se_2way_ct": 4.308743459499182
+    },
+    "follower": {
+     "b": 8.83482383888725,
+     "se_owner": 1.3307078212287295,
+     "se_cell": 1.5883200811862828,
+     "se_2way_cell": 1.6413072249849971,
+     "se_cfy": 1.4145309731949636,
+     "se_2way_cfy": 1.4691776947221442,
+     "se_ct": 1.1411838449407712,
+     "se_2way_ct": 1.188454369648887
+    }
+   },
+   "info": {
+    "n": 295836,
+    "k": 22,
+    "clusters": {
+     "owner": 171765,
+     "cell": 415,
+     "owner_x_cell": 232557,
+     "cfy": 483,
+     "owner_x_cfy": 228175,
+     "ct": 527,
+     "owner_x_ct": 204183
+    },
+    "neg_eig": {
+     "cell": 1,
+     "cfy": 1,
+     "ct": 0
+    }
+   },
+   "n": 295836,
+   "n_levels": [
+    309,
+    2367,
+    293160
+   ],
+   "mean_y": 37.843602536540516
+  },
+  "filing_same_rows_gpt": {
+   "coef": {
+    "pioneer": {
+     "b": -5.018998076778084,
+     "se_owner": 4.666936173579091,
+     "se_cell": 5.374077536711029,
+     "se_2way_cell": 5.56700397031738,
+     "se_cfy": 3.9811894555135035,
+     "se_2way_cfy": 4.231484417197426,
+     "se_ct": 3.7443543239999335,
+     "se_2way_ct": 3.9377978987900306
+    },
+    "follower": {
+     "b": -0.4940770833489376,
+     "se_owner": 1.4687177039311619,
+     "se_cell": 1.528065048058305,
+     "se_2way_cell": 1.6488194214450302,
+     "se_cfy": 1.5575046553290965,
+     "se_2way_cfy": 1.6597071423958718,
+     "se_ct": 1.3431008611780517,
+     "se_2way_ct": 1.4620365838751308
+    }
+   },
+   "info": {
+    "n": 295836,
+    "k": 22,
+    "clusters": {
+     "owner": 171765,
+     "cell": 415,
+     "owner_x_cell": 232557,
+     "cfy": 483,
+     "owner_x_cfy": 228175,
+     "ct": 527,
+     "owner_x_ct": 204183
+    },
+    "neg_eig": {
+     "cell": 1,
+     "cfy": 1,
+     "ct": 0
+    }
+   },
+   "n": 295836,
+   "n_levels": [
+    149,
+    2826,
+    292861
+   ],
+   "mean_y": 37.843602536540516
+  }
+ }
+}
